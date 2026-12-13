@@ -6,6 +6,7 @@
 <title>POSIBL | פיתוח אפליקציות ואתרים במחיר נגיש</title>
 <meta name="description" content="POSIBL מפתחת אפליקציות iOS ואנדרואיד, וגם אתרים ודפי נחיתה, לעסקים ולאנשים פרטיים. מאפיון ועד ההשקה, בשבועות ובמחיר נגיש.">
 <meta name="keywords" content="פיתוח אפליקציות, בניית אפליקציה לעסק, אפליקציה במחיר נגיש, אפליקציה לזימון תורים, אפליקציה למאמן כושר, פיתוח אפליקציות iOS ואנדרואיד, בניית אתרים, דף נחיתה לעסק">
+<link rel="icon" type="image/svg+xml" href="img/brand/posibl-mark.svg">
 <link rel="icon" type="image/png" href="img/brand/favicon-64.png">
 <link rel="apple-touch-icon" href="img/brand/apple-touch-icon.png">
 <link rel="canonical" href="https://yoskad.github.io/app-studio-landing/">
@@ -54,19 +55,11 @@ svg.i{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.7;stro
 nav{position:fixed;top:16px;inset-inline:0;z-index:60}
 nav .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:9px 9px 9px 18px;padding-inline-start:18px;border:1px solid var(--line);border-radius:16px;background:rgba(20,22,31,.6);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4)}
 .logo{display:flex;align-items:center;gap:10px;font-family:Rubik;font-weight:600;font-size:19px;letter-spacing:-.01em}
-.nxl{--s:36px;display:inline-block;width:var(--s);height:var(--s);perspective:calc(var(--s)*6);flex:none}
-.nxl.ft{--s:26px}
-.nxl.xl{--s:clamp(96px,11vw,132px)}
-.nxl-in{position:relative;display:block;width:100%;height:100%;transform-style:preserve-3d;will-change:transform}
-.nxl-base{position:absolute;inset:0;width:100%;height:100%;border-radius:22%;box-shadow:0 calc(var(--s)*.18) calc(var(--s)*.4) calc(var(--s)*-.14) rgba(0,0,0,.75);transform:translateZ(0)}
-.nxl-fx{position:absolute;inset:0;width:100%;height:100%;overflow:visible;transform:translateZ(calc(var(--s)*.06))}
-.nxl-trail{fill:none;stroke:#8DE3CB;stroke-width:20;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:100;stroke-dashoffset:100;opacity:.9}
-.nxl-shine{fill:none;stroke:#E6E9FF;stroke-width:58;stroke-linecap:round;stroke-linejoin:round;opacity:0;mix-blend-mode:screen}
-.nxl-dot{position:absolute;left:72.66%;top:75%;width:13%;height:13%;margin:-6.5% 0 0 -6.5%;border-radius:50%;
-  background:radial-gradient(circle at 34% 30%,#F2FFFB 0 10%,#A8F0D9 30%,#5FC9A8 70%,#3E9E83 100%);
-  box-shadow:0 0 calc(var(--s)*.12) rgba(141,227,203,.75),0 calc(var(--s)*.04) calc(var(--s)*.06) rgba(0,0,0,.45);transform:translateZ(calc(var(--s)*.22))}
+.pmark{display:block;width:36px;height:36px;flex:none}
+.pmark.ft{width:26px;height:26px}
+.pmark.xl{width:clamp(88px,9vw,112px);height:auto}
 .hero-logo{display:flex;justify-content:center;margin-bottom:26px}
-.hero-logo .nxl{filter:drop-shadow(0 20px 40px rgba(125,134,245,.25))}
+
 .nx-word{font-family:Rubik;font-weight:600;font-size:20px;letter-spacing:.04em}
 nav ul{display:flex;gap:4px;list-style:none}
 nav ul a{display:block;padding:8px 14px;border-radius:10px;color:var(--muted);font-size:15px;transition:color .2s,background .2s}
@@ -322,7 +315,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
 <nav>
   <div class="wrap bar">
     <a href="#top" class="logo" aria-label="POSIBL">
-      <span class="nxl hd" aria-hidden="true"><span class="nxl-in"><img class="nxl-base" src="img/brand/posibl-base.png" alt=""><svg class="nxl-fx" viewBox="0 0 512 512"><defs><filter id="nxbhd" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="10"/></filter></defs><path class="nxl-shine" d="M168 390V130H270A66 66 0 0 1 270 262H168" filter="url(#nxbhd)"/><path class="nxl-trail" d="M168 390V130H270A66 66 0 0 1 270 262H168" pathLength="100"/></svg><span class="nxl-dot"></span></span></span>
+      <img class="pmark hd" src="img/brand/posibl-mark.svg" alt="" aria-hidden="true">
       <span class="nx-word">POSIBL</span>
     </a>
     <ul>
@@ -340,7 +333,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
   <div class="bg-grid"></div>
   <div class="aurora a1"></div><div class="aurora a2"></div>
   <div class="wrap">
-    <div class="hero-logo h-in"><span class="nxl xl" aria-hidden="true"><span class="nxl-in"><img class="nxl-base" src="img/brand/posibl-base.png" alt=""><svg class="nxl-fx" viewBox="0 0 512 512"><defs><filter id="nxbxl" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="10"/></filter></defs><path class="nxl-shine" d="M168 390V130H270A66 66 0 0 1 270 262H168" filter="url(#nxbxl)"/><path class="nxl-trail" d="M168 390V130H270A66 66 0 0 1 270 262H168" pathLength="100"/></svg><span class="nxl-dot"></span></span></span></div>
+    <div class="hero-logo h-in"><img class="pmark xl" src="img/brand/posibl-mark.svg" alt="" aria-hidden="true"></div>
     <span class="tag h-in"><b>חדש</b>אפליקציה לעסק כבר לא שמורה רק לחברות גדולות</span>
     <h1>
       <span class="ln"><span>אפליקציה אמיתית לעסק שלך.</span></span>
@@ -642,7 +635,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
   </div>
 </section>
 
-<footer><div class="wrap"><span class="logo" style="font-size:16px"><span class="nxl ft" aria-hidden="true"><span class="nxl-in"><img class="nxl-base" src="img/brand/posibl-base.png" alt=""><svg class="nxl-fx" viewBox="0 0 512 512"><defs><filter id="nxbft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="10"/></filter></defs><path class="nxl-shine" d="M168 390V130H270A66 66 0 0 1 270 262H168" filter="url(#nxbft)"/><path class="nxl-trail" d="M168 390V130H270A66 66 0 0 1 270 262H168" pathLength="100"/></svg><span class="nxl-dot"></span></span></span><span class="nx-word">POSIBL</span></span><span>© <span id="y"></span> POSIBL · פיתוח אפליקציות ואתרים</span></div></footer>
+<footer><div class="wrap"><span class="logo" style="font-size:16px"><img class="pmark ft" src="img/brand/posibl-mark.svg" alt="" aria-hidden="true"><span class="nx-word">POSIBL</span></span><span>© <span id="y"></span> POSIBL · פיתוח אפליקציות ואתרים</span></div></footer>
 
 <a class="wa" id="waBtn" href="#" aria-label="דברו איתנו בוואטסאפ"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 4.9L2 22l5.3-1.4c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg></a>
 
@@ -779,36 +772,7 @@ if (!window.gsap || reduce) {
 }
 
 /* ---------- animated 3D logo ---------- */
-(function(){
-  const logos=[...document.querySelectorAll('.nxl')];
-  if(!window.gsap||matchMedia('(prefers-reduced-motion: reduce)').matches){logos.forEach(l=>l.querySelector('.nxl-dot'));return;}
-  const REST={x:372,y:384};
-  logos.forEach((el,n)=>{
-    const inner=el.querySelector('.nxl-in'), base=el.querySelector('.nxl-base'), trail=el.querySelector('.nxl-trail'),
-          shine=el.querySelector('.nxl-shine'), dot=el.querySelector('.nxl-dot');
-    const L=trail.getTotalLength(), pr={p:0};
-    const put=(x,y)=>{dot.style.left=(x/5.12)+'%';dot.style.top=(y/5.12)+'%';};
-    const follow=()=>{const pt=trail.getPointAtLength(pr.p*L);put(pt.x,pt.y);gsap.set(trail,{strokeDashoffset:100-pr.p*100});};
-    const start=trail.getPointAtLength(0), hop={x:REST.x,y:REST.y};
-    /* gentle continuous float in 3D */
-    gsap.fromTo(inner,{rotateY:-16},{rotateY:16,duration:3.6,ease:'sine.inOut',yoyo:true,repeat:-1});
-    gsap.fromTo(inner,{rotateX:10},{rotateX:-8,duration:2.7,ease:'sine.inOut',yoyo:true,repeat:-1,delay:-1.2});
-    /* dot traces the P, then the P pops */
-    const tl=gsap.timeline({repeat:-1,repeatDelay:1.4,delay:.8+n*.15});
-    tl.set(pr,{p:0}).set(trail,{strokeDashoffset:100,opacity:.9})
-      .to(hop,{x:start.x,y:start.y,duration:.55,ease:'power2.inOut',onUpdate:()=>put(hop.x,hop.y)})
-      .to(dot,{scale:.8,duration:.12,yoyo:true,repeat:1},'<.4')
-      .to(pr,{p:1,duration:2,ease:'power1.inOut',onUpdate:follow})
-      .to(hop,{x:REST.x,y:REST.y,duration:.6,ease:'back.out(2.2)',onStart:()=>{const pt=trail.getPointAtLength(L);hop.x=pt.x;hop.y=pt.y;},onUpdate:()=>put(hop.x,hop.y)})
-      .to(base,{scale:1.07,z:calc(el),duration:.35,ease:'power2.out'},'<')
-      .to(shine,{opacity:.55,duration:.25,ease:'power1.out'},'<')
-      .to(trail,{opacity:0,duration:.6},'<.1')
-      .to(shine,{opacity:0,duration:.9,ease:'power2.in'},'>-.2')
-      .to(base,{scale:1,z:0,duration:.9,ease:'elastic.out(1,.5)'},'<')
-      .to(dot,{scale:1.35,duration:.18,yoyo:true,repeat:1,ease:'power1.out'},'<.1');
-  });
-  function calc(el){return el.offsetWidth*.12;}
-})();
+
 </script>
 </body>
 </html>
