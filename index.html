@@ -142,6 +142,12 @@ section{position:relative}
 .slot .c{z-index:3}
 .slot .l,.slot .r{width:min(225px,24vh);z-index:2}
 .slot .l img,.slot .r img{filter:brightness(.78) saturate(.9)}
+.device.watch{border-radius:30%/26%;padding:14px;background:linear-gradient(160deg,#3A3F52,#101118)}
+.device.watch img,.device.watch::after{border-radius:22%/19%}
+.device.watch::after{inset:14px}
+.device.watch::before{content:"";position:absolute;right:-7px;top:24%;width:8px;height:16%;border-radius:4px;background:linear-gradient(90deg,#4A5066,#23262F)}
+.slot.watches .c{width:min(290px,31vh)}
+.slot.watches .l,.slot.watches .r{width:min(210px,23vh)}
 .progress{position:absolute;bottom:42px;left:50%;transform:translateX(-50%);display:flex;gap:10px;z-index:5}
 .progress button{width:38px;height:38px;border-radius:11px;border:1px solid var(--line2);background:var(--panel);padding:3px;cursor:pointer;opacity:.45;transition:opacity .3s,transform .3s,border-color .3s}
 .progress button img{border-radius:8px;width:100%;height:100%;object-fit:cover}
@@ -159,6 +165,11 @@ section{position:relative}
   .m-shot .l{transform:translate(-118%,-46%) rotate(-7deg)}
   .m-shot .r{transform:translate(18%,-46%) rotate(7deg)}
   .m-shot .l img,.m-shot .r img{filter:brightness(.8)}
+  .m-shot.watches{height:min(70vw,330px)}
+  .m-shot .device.watch{padding:8px}
+  .m-shot .device.watch::after{inset:8px}
+  .m-shot.watches .c{width:50%}
+  .m-shot.watches .l,.m-shot.watches .r{width:36%}
 }
 
 /* web */
@@ -290,7 +301,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
   <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></symbol>
   <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></symbol>
   <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
-  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></symbol>
+  <symbol id="i-timer" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 9v4l2.5 2M10 2h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></symbol>
 </svg>
 
 <nav>
@@ -346,7 +357,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
   <div class="wrap">
     <div class="cell rv"><div class="n">24h</div><p>זמן תגובה לכל פנייה</p></div>
     <div class="cell rv"><div class="n">2–6</div><p>שבועות מרעיון להשקה</p></div>
-    <div class="cell rv"><div class="n"><span class="count" data-to="3">0</span></div><p>פלטפורמות: iOS, Android, Web</p></div>
+    <div class="cell rv"><div class="n"><span class="count" data-to="4">0</span></div><p>פלטפורמות: iOS, Android, Web ו-Apple Watch</p></div>
     <div class="cell rv"><div class="n"><span class="count" data-to="100">0</span>%</div><p>בעלות שלכם על הקוד</p></div>
   </div>
 </div>
@@ -439,6 +450,18 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
           </ul>
           <div class="pills"><span>Web</span><span>מובייל וטאבלט</span><span>זיהוי דיבור</span><span>AI</span></div>
         </article>
+        <article class="chapter" data-c="#4ADE80" style="--c:#4ADE80">
+          <div class="m-shot watches"><div class="device watch l"><img src="img/screens/trainwatch-l.jpg" alt="" loading="lazy"></div><div class="device watch r"><img src="img/screens/trainwatch-r.jpg" alt="" loading="lazy"></div><div class="device watch c"><img src="img/screens/trainwatch-c.jpg" alt="" loading="lazy"></div></div>
+          <div class="top"><img src="img/apps/trainwatch.jpg" alt="האייקון של Train Timer"><span class="kind">Apple Watch · חדר כושר</span><span class="mono idx">07</span></div>
+          <h3>Train Timer</h3>
+          <p>טיימר מנוחה לאפל וואץ' שנבנה לחדר הכושר: סיבוב של הכתר קובע זמן, לחיצה אחת מתחילה, והשעון רוטט כשהגיע הזמן לסט הבא. בלי לגעת בטלפון.</p>
+          <ul>
+            <li><span class="dot"><svg class="i"><use href="#i-timer"/></svg></span>טיימר מנוחה, שעון עצר וספירת הכנה לתרגיל</li>
+            <li><span class="dot"><svg class="i"><use href="#i-heart"/></svg></span>דופק וקלוריות בזמן אמת, נשמר ב-Apple Health</li>
+            <li><span class="dot"><svg class="i"><use href="#i-bell"/></svg></span>צלצול ורטט בזמן גם כשהיד למטה</li>
+          </ul>
+          <div class="pills"><span>watchOS</span><span>HealthKit</span><span>עברית ואנגלית</span></div>
+        </article>
       </div>
 
       <div class="stage" id="stage">
@@ -449,6 +472,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
         <div class="slot"><div class="device l"><img src="img/screens/semester-l.jpg" alt=""></div><div class="device r"><img src="img/screens/semester-r.jpg" alt=""></div><div class="device c"><img src="img/screens/semester-c.jpg" alt=""></div></div>
         <div class="slot"><div class="device l"><img src="img/screens/cinch-l.jpg" alt=""></div><div class="device r"><img src="img/screens/cinch-r.jpg" alt=""></div><div class="device c"><img src="img/screens/cinch-c.jpg" alt=""></div></div>
         <div class="slot"><div class="device l"><img src="img/screens/english-l.jpg" alt=""></div><div class="device r"><img src="img/screens/english-r.jpg" alt=""></div><div class="device c"><img src="img/screens/english-c.jpg" alt=""></div></div>
+        <div class="slot watches"><div class="device watch l"><img src="img/screens/trainwatch-l.jpg" alt=""></div><div class="device watch r"><img src="img/screens/trainwatch-r.jpg" alt=""></div><div class="device watch c"><img src="img/screens/trainwatch-c.jpg" alt=""></div></div>
         <div class="progress" id="prog">
           <button aria-label="המספרה של מיכאל"><img src="img/apps/michael.jpg" alt=""></button>
           <button aria-label="Y·GYM"><img src="img/apps/gym.jpg" alt=""></button>
@@ -456,6 +480,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
           <button aria-label="סמסטר"><img src="img/apps/semester.jpg" alt=""></button>
           <button aria-label="Cinch"><img src="img/apps/cinch.jpg" alt=""></button>
           <button aria-label="English Buddy"><img src="img/apps/english.jpg" alt=""></button>
+          <button aria-label="Train Timer"><img src="img/apps/trainwatch.jpg" alt=""></button>
         </div>
       </div>
     </div>
@@ -640,7 +665,8 @@ const stage = document.getElementById('stage');
 let active = -1;
 function sidePos(s) {
   const w = s.querySelector('.c').offsetWidth;
-  return {l: {x: -w * .68, y: 26, rotate: -7, rotateY: 22}, r: {x: w * .68, y: 26, rotate: 7, rotateY: -22}};
+  const f = s.classList.contains('watches') ? .78 : .68;
+  return {l: {x: -w * f, y: 26, rotate: -7, rotateY: 22}, r: {x: w * f, y: 26, rotate: 7, rotateY: -22}};
 }
 function setActive(i) {
   if (i === active) return;
