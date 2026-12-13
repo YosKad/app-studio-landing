@@ -11,7 +11,7 @@
 <meta property="og:locale" content="he_IL">
 <meta property="og:title" content="Appi | אפליקציה אמיתית, במחיר נגיש">
 <meta property="og:description" content="מאפיון ועד App Store ו-Google Play. אפליקציות שכבר עובדות אצל עסקים אמיתיים.">
-<meta property="og:image" content="https://yoskad.github.io/app-studio-landing/img/screens/michael.jpg">
+<meta property="og:image" content="https://yoskad.github.io/app-studio-landing/img/screens/michael-c.jpg">
 <meta name="theme-color" content="#14161F">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,7 +23,7 @@
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"כמה זמן לוקח לבנות אפליקציה?","acceptedAnswer":{"@type":"Answer","text":"אפליקציה ממוקדת מוכנה בדרך כלל תוך שבועיים עד שישה שבועות."}},
 {"@type":"Question","name":"האפליקציה שייכת לי?","acceptedAnswer":{"@type":"Answer","text":"כן. הקוד, החשבונות בחנויות והנתונים רשומים על שמכם."}},
-{"@type":"Question","name":"למה המחיר נגיש יותר מבית תוכנה?","acceptedAnswer":{"@type":"Answer","text":"אנחנו עובדים עם כלי פיתוח מבוססי AI ותהליך רזה, וכך חוסכים חודשי עבודה."}}]}
+{"@type":"Question","name":"למה המחיר נגיש יותר מבית תוכנה?","acceptedAnswer":{"@type":"Answer","text":"תשתיות מוכנות ותהליך עבודה מוכח חוסכים חודשי עבודה בכל פרויקט, והחיסכון עובר ללקוח."}}]}
 </script>
 <style>
 :root{
@@ -135,12 +135,13 @@ section{position:relative}
 .stage .ring{position:absolute;width:600px;height:600px;border-radius:50%;border:1px solid var(--line)}
 .stage .ring.r2{width:760px;height:760px;opacity:.6}
 .stage .ring::before{content:"";position:absolute;top:-4px;left:50%;width:8px;height:8px;border-radius:50%;background:var(--sc,#A5B0FF);box-shadow:0 0 16px var(--sc,#A5B0FF);transition:background .8s}
-.slot{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
-.slot .device{position:relative;width:min(300px,30vh)}
-.slot .device.back{position:absolute;width:min(250px,25vh);transform:translate(-150px,40px) rotate(-8deg);opacity:.9;filter:saturate(.9)}
-.slot .tablet{width:min(620px,92%);border-radius:34px;padding:12px}
-.slot .tablet img,.slot .tablet::after{border-radius:24px}
-.slot .tablet::after{inset:12px}
+.slot{position:absolute;inset:0;pointer-events:none;perspective:1600px}
+.slot .device{position:absolute;top:50%;left:50%;width:min(270px,29vh);border-radius:44px;padding:8px}
+.slot .device img,.slot .device::after{border-radius:36px}
+.slot .device::after{inset:8px}
+.slot .c{z-index:3}
+.slot .l,.slot .r{width:min(225px,24vh);z-index:2}
+.slot .l img,.slot .r img{filter:brightness(.78) saturate(.9)}
 .progress{position:absolute;bottom:42px;left:50%;transform:translateX(-50%);display:flex;gap:10px;z-index:5}
 .progress button{width:38px;height:38px;border-radius:11px;border:1px solid var(--line2);background:var(--panel);padding:3px;cursor:pointer;opacity:.45;transition:opacity .3s,transform .3s,border-color .3s}
 .progress button img{border-radius:8px;width:100%;height:100%;object-fit:cover}
@@ -149,9 +150,15 @@ section{position:relative}
 @media (max-width:900px){
   .show{grid-template-columns:1fr}.stage{display:none}
   .chapter{min-height:auto;opacity:1;padding:40px 0 70px;border-bottom:1px solid var(--line)}
-  .m-shot{display:block;position:relative;margin:0 auto 34px;width:min(250px,70%)}
-  .m-shot .device{position:relative;width:100%}
-  .m-shot.tab{width:100%}
+  .m-shot{display:block;position:relative;height:min(112vw,520px);margin:0 0 30px}
+  .m-shot .device{position:absolute;top:50%;left:50%;width:46%;padding:5px;border-radius:28px;transform:translate(-50%,-50%)}
+  .m-shot .device img,.m-shot .device::after{border-radius:23px}
+  .m-shot .device::after{inset:5px}
+  .m-shot .c{z-index:2}
+  .m-shot .l,.m-shot .r{width:37%;z-index:1}
+  .m-shot .l{transform:translate(-118%,-46%) rotate(-7deg)}
+  .m-shot .r{transform:translate(18%,-46%) rotate(7deg)}
+  .m-shot .l img,.m-shot .r img{filter:brightness(.8)}
 }
 
 /* web */
@@ -307,7 +314,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
   <div class="bg-grid"></div>
   <div class="aurora a1"></div><div class="aurora a2"></div>
   <div class="wrap">
-    <span class="tag h-in"><b>חדש</b>פיתוח אפליקציות מואץ AI, במחיר נגיש</span>
+    <span class="tag h-in"><b>חדש</b>אפליקציה לעסק כבר לא שמורה רק לחברות גדולות</span>
     <h1>
       <span class="ln"><span>אפליקציה אמיתית לעסק שלך.</span></span>
       <span class="ln"><span class="grad">במחיר שמתאים לכל אחד.</span></span>
@@ -326,18 +333,18 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
 
     <div class="fan" id="fan">
       <div class="floor"></div>
-      <div class="device d5"><img src="img/screens/cinch.jpg" alt="מסך מתוך Cinch"></div>
-      <div class="device d4"><img src="img/screens/workshift.jpg" alt="מסך מתוך WorkShift"></div>
-      <div class="device d3"><img src="img/screens/semester.jpg" alt="מסך מתוך סמסטר"></div>
-      <div class="device d2"><img src="img/screens/gym.jpg" alt="מסך מתוך Y·GYM"></div>
-      <div class="device d1"><img src="img/screens/michael.jpg" alt="מסך מתוך אפליקציית המספרה של מיכאל"></div>
+      <div class="device d5"><img src="img/screens/cinch-c.jpg" alt="מסך מתוך Cinch"></div>
+      <div class="device d4"><img src="img/screens/workshift-c.jpg" alt="מסך מתוך WorkShift"></div>
+      <div class="device d3"><img src="img/screens/semester-c.jpg" alt="מסך מתוך סמסטר"></div>
+      <div class="device d2"><img src="img/screens/gym-c.jpg" alt="מסך מתוך Y·GYM"></div>
+      <div class="device d1"><img src="img/screens/michael-c.jpg" alt="מסך מתוך אפליקציית המספרה של מיכאל"></div>
     </div>
   </div>
 </header>
 
 <div class="strip">
   <div class="wrap">
-    <div class="cell rv"><div class="n"><span class="count" data-to="6">0</span></div><p>אפליקציות שבנינו ועובדות</p></div>
+    <div class="cell rv"><div class="n">24h</div><p>זמן תגובה לכל פנייה</p></div>
     <div class="cell rv"><div class="n">2–6</div><p>שבועות מרעיון להשקה</p></div>
     <div class="cell rv"><div class="n"><span class="count" data-to="3">0</span></div><p>פלטפורמות: iOS, Android, Web</p></div>
     <div class="cell rv"><div class="n"><span class="count" data-to="100">0</span>%</div><p>בעלות שלכם על הקוד</p></div>
@@ -348,15 +355,15 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
 <section class="sec" id="work" style="padding-bottom:40px">
   <div class="wrap">
     <div class="head">
-      <span class="mono rv">SELECTED WORK / 06</span>
+      <span class="mono rv">SELECTED WORK</span>
       <h2 class="h2 rv">אפליקציות שכבר <span class="grad">עובדות בשטח.</span></h2>
-      <p class="sub rv">כל אחת התחילה משיחה אחת עם בעל עסק או עם רעיון. גללו כדי לראות מה בנינו.</p>
+      <p class="sub rv">מבחר קטן מתוך הפרויקטים שבנינו לעסקים וללקוחות פרטיים. גללו כדי להציץ פנימה.</p>
     </div>
 
     <div class="show">
       <div class="chapters">
         <article class="chapter" data-c="#D9B26A" style="--c:#D9B26A">
-          <div class="m-shot"><div class="device"><img src="img/screens/michael.jpg" alt="" loading="lazy"></div></div>
+          <div class="m-shot"><div class="device l"><img src="img/screens/michael-l.jpg" alt="" loading="lazy"></div><div class="device r"><img src="img/screens/michael-r.jpg" alt="" loading="lazy"></div><div class="device c"><img src="img/screens/michael-c.jpg" alt="" loading="lazy"></div></div>
           <div class="top"><img src="img/apps/michael.jpg" alt="הלוגו של Michael Akav"><span class="kind">מספרה · זימון תורים</span><span class="mono idx">01</span></div>
           <h3>המספרה של מיכאל</h3>
           <p>אפליקציה לניהול מספרה: הלקוחות קובעים תור לבד, מיכאל מאשר בלחיצה, וכל היומן, הלקוחות והשירותים נמצאים במקום אחד.</p>
@@ -369,7 +376,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
         </article>
 
         <article class="chapter" data-c="#C8F25A" style="--c:#C8F25A">
-          <div class="m-shot"><div class="device"><img src="img/screens/gym.jpg" alt="" loading="lazy"></div></div>
+          <div class="m-shot"><div class="device l"><img src="img/screens/gym-l.jpg" alt="" loading="lazy"></div><div class="device r"><img src="img/screens/gym-r.jpg" alt="" loading="lazy"></div><div class="device c"><img src="img/screens/gym-c.jpg" alt="" loading="lazy"></div></div>
           <div class="top"><img src="img/apps/gym.jpg" alt="האייקון של Y·GYM"><span class="kind">כושר · אימונים ותזונה</span><span class="mono idx">02</span></div>
           <h3>Y·GYM</h3>
           <p>יומן אימונים חכם: מציג את האימון הבא, זוכר מה הרמתם בפעם הקודמת, עוקב אחרי תזונה וממליץ מתי להעלות משקל.</p>
@@ -382,7 +389,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
         </article>
 
         <article class="chapter" data-c="#8FB0FF" style="--c:#8FB0FF">
-          <div class="m-shot"><div class="device"><img src="img/screens/workshift.jpg" alt="" loading="lazy"></div></div>
+          <div class="m-shot"><div class="device l"><img src="img/screens/workshift-l.jpg" alt="" loading="lazy"></div><div class="device r"><img src="img/screens/workshift-r.jpg" alt="" loading="lazy"></div><div class="device c"><img src="img/screens/workshift-c.jpg" alt="" loading="lazy"></div></div>
           <div class="top"><img src="img/apps/workshift.jpg" alt="האייקון של WorkShift"><span class="kind">צוותים · סידור עבודה</span><span class="mono idx">03</span></div>
           <h3>WorkShift</h3>
           <p>הסידור של כל הצוות בכיס של כל אחד. הסדרן בונה את החודש בטלפון, כולם רואים מיד, והחלפות ואילוצים קורים בתוך האפליקציה.</p>
@@ -395,7 +402,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
         </article>
 
         <article class="chapter" data-c="#FF8A80" style="--c:#FF8A80">
-          <div class="m-shot"><div class="device"><img src="img/screens/semester.jpg" alt="" loading="lazy"></div></div>
+          <div class="m-shot"><div class="device l"><img src="img/screens/semester-l.jpg" alt="" loading="lazy"></div><div class="device r"><img src="img/screens/semester-r.jpg" alt="" loading="lazy"></div><div class="device c"><img src="img/screens/semester-c.jpg" alt="" loading="lazy"></div></div>
           <div class="top"><img src="img/apps/semester.jpg" alt="האייקון של סמסטר"><span class="kind">סטודנטים · ניהול לימודים</span><span class="mono idx">04</span></div>
           <h3>סמסטר</h3>
           <p>כל התואר במקום אחד: השיעור הבא, משימות היום, מטלות ומבחנים. מעלים צילום של מערכת השעות והאפליקציה מסדרת הכול לבד.</p>
@@ -408,7 +415,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
         </article>
 
         <article class="chapter" data-c="#7FD9A6" style="--c:#7FD9A6">
-          <div class="m-shot"><div class="device"><img src="img/screens/cinch.jpg" alt="" loading="lazy"></div></div>
+          <div class="m-shot"><div class="device l"><img src="img/screens/cinch-l.jpg" alt="" loading="lazy"></div><div class="device r"><img src="img/screens/cinch-r.jpg" alt="" loading="lazy"></div><div class="device c"><img src="img/screens/cinch-c.jpg" alt="" loading="lazy"></div></div>
           <div class="top"><img src="img/apps/cinch.jpg" alt="האייקון של Cinch"><span class="kind">כסף · מעקב מנויים</span><span class="mono idx">05</span></div>
           <h3>Cinch</h3>
           <p>מוצאת את כל המנויים שאתם משלמים עליהם, מתריעה לפני חידוש או סוף תקופת ניסיון, ומראה איפה אפשר לחסוך. זמינה ב-Google Play.</p>
@@ -421,7 +428,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
         </article>
 
         <article class="chapter" data-c="#B9A6FF" style="--c:#B9A6FF">
-          <div class="m-shot tab"><div class="device tablet"><img src="img/screens/english.jpg" alt="" loading="lazy"></div></div>
+          <div class="m-shot"><div class="device l"><img src="img/screens/english-l.jpg" alt="" loading="lazy"></div><div class="device r"><img src="img/screens/english-r.jpg" alt="" loading="lazy"></div><div class="device c"><img src="img/screens/english-c.jpg" alt="" loading="lazy"></div></div>
           <div class="top"><img src="img/apps/english.jpg" alt="הדמות של English Buddy"><span class="kind">חינוך · ילדים 4–6</span><span class="mono idx">06</span></div>
           <h3>English Buddy</h3>
           <p>אנגלית לילדים עם חבר שמדבר, מקשיב ומשחק. הילד בוחר דמות, משוחח איתה ולומד מילים דרך משחקים קצרים.</p>
@@ -430,18 +437,18 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
             <li><span class="dot"><svg class="i"><use href="#i-game"/></svg></span>משחקים ושיעורים של 10 דקות</li>
             <li><span class="dot"><svg class="i"><use href="#i-star"/></svg></span>התאמה לגיל ולרמה של הילד</li>
           </ul>
-          <div class="pills"><span>Web</span><span>טאבלט</span><span>זיהוי דיבור</span><span>AI</span></div>
+          <div class="pills"><span>Web</span><span>מובייל וטאבלט</span><span>זיהוי דיבור</span><span>AI</span></div>
         </article>
       </div>
 
       <div class="stage" id="stage">
         <div class="ring r2"></div><div class="ring"></div><div class="glow"></div>
-        <div class="slot"><div class="device back"><img src="img/screens/michael2.jpg" alt=""></div><div class="device"><img src="img/screens/michael.jpg" alt=""></div></div>
-        <div class="slot"><div class="device back"><img src="img/screens/gym2.jpg" alt=""></div><div class="device"><img src="img/screens/gym.jpg" alt=""></div></div>
-        <div class="slot"><div class="device"><img src="img/screens/workshift.jpg" alt=""></div></div>
-        <div class="slot"><div class="device"><img src="img/screens/semester.jpg" alt=""></div></div>
-        <div class="slot"><div class="device back"><img src="img/screens/cinch2.jpg" alt=""></div><div class="device"><img src="img/screens/cinch.jpg" alt=""></div></div>
-        <div class="slot"><div class="device tablet"><img src="img/screens/english.jpg" alt=""></div></div>
+        <div class="slot"><div class="device l"><img src="img/screens/michael-l.jpg" alt=""></div><div class="device r"><img src="img/screens/michael-r.jpg" alt=""></div><div class="device c"><img src="img/screens/michael-c.jpg" alt=""></div></div>
+        <div class="slot"><div class="device l"><img src="img/screens/gym-l.jpg" alt=""></div><div class="device r"><img src="img/screens/gym-r.jpg" alt=""></div><div class="device c"><img src="img/screens/gym-c.jpg" alt=""></div></div>
+        <div class="slot"><div class="device l"><img src="img/screens/workshift-l.jpg" alt=""></div><div class="device r"><img src="img/screens/workshift-r.jpg" alt=""></div><div class="device c"><img src="img/screens/workshift-c.jpg" alt=""></div></div>
+        <div class="slot"><div class="device l"><img src="img/screens/semester-l.jpg" alt=""></div><div class="device r"><img src="img/screens/semester-r.jpg" alt=""></div><div class="device c"><img src="img/screens/semester-c.jpg" alt=""></div></div>
+        <div class="slot"><div class="device l"><img src="img/screens/cinch-l.jpg" alt=""></div><div class="device r"><img src="img/screens/cinch-r.jpg" alt=""></div><div class="device c"><img src="img/screens/cinch-c.jpg" alt=""></div></div>
+        <div class="slot"><div class="device l"><img src="img/screens/english-l.jpg" alt=""></div><div class="device r"><img src="img/screens/english-r.jpg" alt=""></div><div class="device c"><img src="img/screens/english-c.jpg" alt=""></div></div>
         <div class="progress" id="prog">
           <button aria-label="המספרה של מיכאל"><img src="img/apps/michael.jpg" alt=""></button>
           <button aria-label="Y·GYM"><img src="img/apps/gym.jpg" alt=""></button>
@@ -519,13 +526,13 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
 <section class="sec" style="padding-top:20px">
   <div class="wrap">
     <div class="head">
-      <span class="mono rv">WHY IT'S ACCESSIBLE NOW</span>
-      <h2 class="h2 rv">מה שפעם דרש צוות שלם, <span class="grad">היום דורש תהליך נכון.</span></h2>
-      <p class="sub rv">כלי פיתוח מבוססי AI קיצרו את זמן הפיתוח בצורה דרמטית. אנחנו משלבים אותם עם תהליך מסודר וניסיון בהעלאה לחנויות, והחיסכון עובר ישירות אליכם.</p>
+      <span class="mono rv">WHY APPI</span>
+      <h2 class="h2 rv">רמה של חברת פיתוח, <span class="grad">במחיר שמתאים גם לעסק קטן.</span></h2>
+      <p class="sub rv">ניסיון, תהליך עבודה מוכח ותשתיות שבנינו מראש מאפשרים לנו לעבוד מהר יותר בלי להתפשר על האיכות. החיסכון עובר ישירות אליכם, וזה מה שהופך אפליקציה לנגישה לכל עסק.</p>
     </div>
     <div class="why">
       <div class="rv"><div class="big grad">×5</div><h3>מהיר יותר</h3><p>שבועות במקום חודשים. גרסה ראשונה לנסות בטלפון כבר בשבוע הראשון.</p></div>
-      <div class="rv"><div class="big grad">1</div><h3>איש קשר אחד</h3><p>מי שמאפיין הוא מי שבונה. בלי מנהלי פרויקטים ובלי טלפון שבור.</p></div>
+      <div class="rv"><div class="big grad">360°</div><h3>הכול תחת קורת גג אחת</h3><p>אפיון, עיצוב, פיתוח, שרתים והעלאה לחנויות. צוות אחד שמלווה אתכם מהרעיון, דרך ההשקה ואחריה.</p></div>
       <div class="rv"><div class="big grad">0</div><h3>הפתעות</h3><p>מחיר סגור מראש, לוח זמנים ברור, והקוד והחשבונות רשומים על שמכם.</p></div>
     </div>
   </div>
@@ -557,9 +564,9 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
       <p class="sub rv">לא מצאתם תשובה? כתבו לנו בוואטסאפ, נענה מהר.</p>
     </div>
     <div class="faq">
-      <details class="rv"><summary>למה המחיר נגיש יותר מבית תוכנה?<span class="pm"><svg class="i"><use href="#i-plus"/></svg></span></summary><p>אנחנו עובדים עם כלי פיתוח מבוססי AI ובתהליך רזה, בלי שכבות ניהול. מה שלוקח לצוות גדול חודשים לוקח לנו שבועות, והחיסכון עובר אליכם. המחיר נקבע מראש לפי היקף האפליקציה.</p></details>
+      <details class="rv"><summary>למה המחיר נגיש יותר מבית תוכנה?<span class="pm"><svg class="i"><use href="#i-plus"/></svg></span></summary><p>לאורך הזמן בנינו תשתיות, רכיבים ותהליך עבודה מוכח שחוסכים חודשי עבודה בכל פרויקט, בלי שכבות ניהול מיותרות. החיסכון עובר אליכם, והמחיר נקבע מראש לפי היקף האפליקציה.</p></details>
       <details class="rv"><summary>כמה זמן לוקח לבנות אפליקציה?<span class="pm"><svg class="i"><use href="#i-plus"/></svg></span></summary><p>אפליקציה ממוקדת מוכנה בדרך כלל תוך שבועיים עד שישה שבועות. בשיחה הראשונה תקבלו לוח זמנים מדויק.</p></details>
-      <details class="rv"><summary>אני צריך להבין בטכנולוגיה?<span class="pm"><svg class="i"><use href="#i-plus"/></svg></span></summary><p>לא. אנחנו מטפלים בשרתים, באבטחה, בחשבונות המפתחים ובהגשה לחנויות, ומסבירים הכול בשפה פשוטה.</p></details>
+      <details class="rv"><summary>אני צריך להבין בטכנולוגיה?<span class="pm"><svg class="i"><use href="#i-plus"/></svg></span></summary><p>לא. הצוות שלנו מטפל בשרתים, באבטחה, בחשבונות המפתחים ובהגשה לחנויות, ומסבירים הכול בשפה פשוטה.</p></details>
       <details class="rv"><summary>אתם בונים גם אתרים?<span class="pm"><svg class="i"><use href="#i-plus"/></svg></span></summary><p>כן. דפי נחיתה, אתרים לעסקים ומערכות Web, באותה רמה ובאותו תהליך. הרבה פעמים נבנה את האתר יחד עם האפליקציה, כדי שהכול ייראה ויעבוד כמו מוצר אחד.</p></details>
       <details class="rv"><summary>האפליקציה שייכת לי?<span class="pm"><svg class="i"><use href="#i-plus"/></svg></span></summary><p>כן, במלואה. הקוד, החשבונות ב-App Store וב-Google Play והנתונים רשומים על שמכם.</p></details>
       <details class="rv"><summary>מה קורה אחרי ההשקה?<span class="pm"><svg class="i"><use href="#i-plus"/></svg></span></summary><p>אפשר להמשיך איתנו לתחזוקה: עדכונים, תיקונים, תאימות לגרסאות חדשות של iOS ואנדרואיד ופיצ'רים חדשים.</p></details>
@@ -631,6 +638,10 @@ const slots = [...document.querySelectorAll('.slot')];
 const dots = [...document.querySelectorAll('#prog button')];
 const stage = document.getElementById('stage');
 let active = -1;
+function sidePos(s) {
+  const w = s.querySelector('.c').offsetWidth;
+  return {l: {x: -w * .68, y: 26, rotate: -7, rotateY: 22}, r: {x: w * .68, y: 26, rotate: 7, rotateY: -22}};
+}
 function setActive(i) {
   if (i === active) return;
   const prev = active; active = i;
@@ -638,19 +649,21 @@ function setActive(i) {
   dots.forEach((d, k) => d.classList.toggle('on', k === i));
   stage.style.setProperty('--sc', chapters[i].dataset.c);
   if (!window.gsap || reduce) { slots.forEach((s, k) => s.style.opacity = k === i ? 1 : 0); return; }
-  const dir = i > prev ? 1 : -1;
+  const dir = prev < 0 ? 1 : (i > prev ? 1 : -1);
   slots.forEach((s, k) => {
-    const front = s.querySelector('.device:not(.back)'), back = s.querySelector('.device.back');
+    const c = s.querySelector('.c'), l = s.querySelector('.l'), r = s.querySelector('.r');
     if (k === i) {
+      const p = sidePos(s);
       gsap.set(s, {opacity: 1, zIndex: 2});
-      gsap.fromTo(front, {y: 140 * dir, rotateX: 18 * dir, rotateY: -14, scale: .86, opacity: 0, filter: 'blur(8px)'},
-        {y: 0, rotateX: 0, rotateY: 0, scale: 1, opacity: 1, filter: 'blur(0px)', duration: 1, ease: 'expo.out', overwrite: true});
-      if (back) gsap.fromTo(back, {x: -60, y: 120 * dir, rotate: -2, opacity: 0},
-        {x: -150, y: 40, rotate: -8, opacity: .9, duration: 1.2, delay: .08, ease: 'expo.out', overwrite: true});
+      gsap.fromTo(c, {xPercent: -50, yPercent: -50, x: 0, y: 160 * dir, rotateX: 20 * dir, scale: .85, opacity: 0, filter: 'blur(8px)'},
+        {y: 0, rotateX: 0, scale: 1, opacity: 1, filter: 'blur(0px)', duration: 1, ease: 'expo.out', overwrite: true});
+      [[l, p.l], [r, p.r]].forEach(([el, q], n) => gsap.fromTo(el,
+        {xPercent: -50, yPercent: -50, x: 0, y: 140 * dir, rotate: 0, rotateY: 0, opacity: 0, scale: .8},
+        {x: q.x, y: q.y, rotate: q.rotate, rotateY: q.rotateY, opacity: 1, scale: 1, duration: 1.2, delay: .1 + n * .06, ease: 'expo.out', overwrite: true}));
     } else if (k === prev) {
       gsap.set(s, {zIndex: 1});
-      gsap.to(front, {y: -120 * dir, scale: .9, opacity: 0, filter: 'blur(8px)', duration: .6, ease: 'power3.in', overwrite: true});
-      if (back) gsap.to(back, {y: -80 * dir, opacity: 0, duration: .5, ease: 'power3.in', overwrite: true});
+      gsap.to(c, {y: -140 * dir, scale: .9, opacity: 0, filter: 'blur(8px)', duration: .6, ease: 'power3.in', overwrite: true});
+      gsap.to([l, r], {x: 0, y: -100 * dir, opacity: 0, duration: .5, ease: 'power3.in', overwrite: true});
     } else {
       gsap.set(s, {zIndex: 0});
     }
