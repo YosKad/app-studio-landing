@@ -3,470 +3,669 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Appi | אפליקציה משלך, במחיר נגיש</title>
-<meta name="description" content="Appi בונה אפליקציות לאנשים רגילים ולעסקים קטנים: רשימת קניות משפחתית, אפליקציה למאמן כושר, זימון תורים ועוד. בלי לדעת קוד, בלי כאב ראש, ובמחיר נגיש.">
-<meta name="keywords" content="בניית אפליקציה, אפליקציה לעסק, פיתוח אפליקציות במחיר נגיש, אפליקציה למשפחה, אפליקציה למאמן כושר, אפליקציה לזימון תורים">
+<title>Appi | פיתוח אפליקציות במחיר נגיש</title>
+<meta name="description" content="Appi מפתחת אפליקציות iOS, אנדרואיד ו-Web לעסקים ולאנשים פרטיים. מאפיון ועד החנות, בשבועות ובמחיר נגיש.">
+<meta name="keywords" content="פיתוח אפליקציות, בניית אפליקציה לעסק, אפליקציה במחיר נגיש, אפליקציה לזימון תורים, אפליקציה למאמן כושר, פיתוח אפליקציות iOS ואנדרואיד">
 <link rel="canonical" href="https://yoskad.github.io/app-studio-landing/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="he_IL">
-<meta property="og:title" content="Appi | גם לך מגיעה אפליקציה">
-<meta property="og:description" content="רעיון קטן מהחיים? אנחנו הופכים אותו לאפליקציה אמיתית, במחיר נגיש.">
-<meta property="og:image" content="https://yoskad.github.io/app-studio-landing/img/hero.jpg">
-<meta name="theme-color" content="#F3EADB">
+<meta property="og:title" content="Appi | אפליקציה אמיתית, במחיר נגיש">
+<meta property="og:description" content="מאפיון ועד App Store ו-Google Play. אפליקציות שכבר עובדות אצל עסקים אמיתיים.">
+<meta property="og:image" content="https://yoskad.github.io/app-studio-landing/img/screens/michael.jpg">
+<meta name="theme-color" content="#14161F">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Suez+One&family=Rubik:wght@400;500;600;700&family=Amatic+SC:wght@700&display=swap" rel="stylesheet">
-
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Hebrew:wght@300;400;500;600;700&family=Rubik:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "Appi",
-  "description": "בניית אפליקציות iOS, אנדרואיד וווב לאנשים פרטיים ולעסקים קטנים, במחיר נגיש.",
-  "areaServed": "IL",
-  "url": "https://yoskad.github.io/app-studio-landing/"
-}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Appi","description":"פיתוח אפליקציות iOS, אנדרואיד ו-Web לעסקים ולאנשים פרטיים, במחיר נגיש.","areaServed":"IL","url":"https://yoskad.github.io/app-studio-landing/"}
 </script>
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {"@type":"Question","name":"אני לא מבין כלום בטכנולוגיה. זה בעיה?","acceptedAnswer":{"@type":"Answer","text":"ממש לא. אתם מספרים מה אתם צריכים, אנחנו מטפלים בכל החלק הטכני."}},
-    {"@type":"Question","name":"כמה זמן לוקח לבנות אפליקציה?","acceptedAnswer":{"@type":"Answer","text":"אפליקציה פשוטה יכולה להיות מוכנה תוך שבוע-שבועיים. אפליקציה מורכבת יותר לוקחת כמה שבועות."}},
-    {"@type":"Question","name":"האפליקציה שייכת לי?","acceptedAnswer":{"@type":"Answer","text":"כן. הקוד והחשבונות בחנויות רשומים על שמכם."}}
-  ]
-}
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"כמה זמן לוקח לבנות אפליקציה?","acceptedAnswer":{"@type":"Answer","text":"אפליקציה ממוקדת מוכנה בדרך כלל תוך שבועיים עד שישה שבועות."}},
+{"@type":"Question","name":"האפליקציה שייכת לי?","acceptedAnswer":{"@type":"Answer","text":"כן. הקוד, החשבונות בחנויות והנתונים רשומים על שמכם."}},
+{"@type":"Question","name":"למה המחיר נגיש יותר מבית תוכנה?","acceptedAnswer":{"@type":"Answer","text":"אנחנו עובדים עם כלי פיתוח מבוססי AI ותהליך רזה, וכך חוסכים חודשי עבודה."}}]}
 </script>
-
 <style>
 :root{
-  --cream:#F3EADB; --paper:#FBF6EE; --sand:#E8DAC3; --line:#E2D3BC;
-  --cocoa:#2B1D14; --brown:#5A3B28; --brown2:#7A5640; --muted:#8A715E;
-  --caramel:#C98A4B; --terra:#D2693F; --butter:#F2C46D; --sage:#93A98A; --blush:#EBB8A0;
-  --r:28px; --shadow:0 1px 0 rgba(255,255,255,.7) inset, 0 18px 40px -18px rgba(90,59,40,.35);
+  --bg:#14161F; --bg2:#191C27; --panel:#1E2130; --panel2:#242838; --line:rgba(255,255,255,.08); --line2:rgba(255,255,255,.14);
+  --text:#ECEEF6; --muted:#9BA1B6; --dim:#6E7489;
+  --acc:#A5B0FF; --acc2:#8DE3CB; --acc3:#FFB9A6;
+  --grad:linear-gradient(100deg,#A5B0FF 0%,#C7B8FF 40%,#8DE3CB 100%);
+  --r:24px; --ease:cubic-bezier(.2,.8,.2,1);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;overflow-x:clip}
-body{overflow-x:clip}
-body{background:var(--cream);color:var(--cocoa);font-family:Rubik,system-ui,sans-serif;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+html{overflow-x:clip}
+body{background:var(--bg);color:var(--text);font-family:"IBM Plex Sans Hebrew",system-ui,sans-serif;line-height:1.65;overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
-h1,h2,h3,.serif{font-family:"Suez One",Rubik,serif;font-weight:400;line-height:1.08;letter-spacing:-.01em}
-.hand{font-family:"Amatic SC",cursive;font-weight:700}
-.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
-.mark{position:relative;white-space:nowrap;z-index:0}
-.mark::after{content:"";position:absolute;inset-inline:-4px;bottom:.06em;height:.32em;background:var(--butter);border-radius:6px;z-index:-1;transform:scaleX(var(--s,1));transform-origin:right;transition:transform 1s cubic-bezier(.2,.8,.2,1)}
-.js .mark::after{--s:0}.js .mark.on::after{--s:1}
+h1,h2,h3{font-family:Rubik,"IBM Plex Sans Hebrew",sans-serif;font-weight:600;line-height:1.08;letter-spacing:-.025em}
+.mono{font-family:"JetBrains Mono",monospace;font-size:12.5px;letter-spacing:.06em;color:var(--dim);direction:ltr;unicode-bidi:isolate}
+.wrap{width:min(1200px,100% - 32px);margin-inline:auto}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+svg.i{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* background */
+.bg-grid{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse 70% 60% at 50% 30%,#000 30%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse 70% 60% at 50% 30%,#000 30%,transparent 75%);opacity:.6}
+.aurora{position:absolute;pointer-events:none;border-radius:50%;filter:blur(110px);opacity:.32}
 
 /* nav */
-nav{position:sticky;top:0;z-index:50;padding:14px 0;transition:background .3s,box-shadow .3s}
-nav.scrolled{background:rgba(243,234,219,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
-.logo{display:flex;align-items:center;gap:10px;font-family:"Suez One";font-size:26px;color:var(--brown)}
-.logo i{width:38px;height:38px;border-radius:12px;background:var(--brown);color:var(--cream);display:grid;place-items:center;font-style:normal;font-size:20px;transform:rotate(-8deg);box-shadow:3px 3px 0 var(--caramel)}
-nav ul{display:flex;gap:30px;list-style:none;font-weight:500;color:var(--brown2)}
-nav ul a{position:relative}
-nav ul a::after{content:"";position:absolute;right:0;bottom:-3px;height:2px;width:0;background:var(--terra);transition:width .3s}
-nav ul a:hover::after{width:100%}
-@media (max-width:860px){nav ul{display:none}}
+nav{position:fixed;top:16px;inset-inline:0;z-index:60}
+nav .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:9px 9px 9px 18px;padding-inline-start:18px;border:1px solid var(--line);border-radius:16px;background:rgba(20,22,31,.6);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4)}
+.logo{display:flex;align-items:center;gap:10px;font-family:Rubik;font-weight:600;font-size:19px;letter-spacing:-.01em}
+.logo svg{width:28px;height:28px}
+nav ul{display:flex;gap:4px;list-style:none}
+nav ul a{display:block;padding:8px 14px;border-radius:10px;color:var(--muted);font-size:15px;transition:color .2s,background .2s}
+nav ul a:hover{color:var(--text);background:rgba(255,255,255,.05)}
+@media (max-width:880px){nav ul{display:none}}
 
-.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:999px;font-weight:600;font-size:17px;cursor:pointer;border:0;font-family:inherit;transition:transform .2s,box-shadow .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 24px;border-radius:14px;font-weight:500;font-size:16px;cursor:pointer;border:0;font-family:inherit;transition:transform .25s var(--ease),background .25s,box-shadow .25s}
 .btn:hover{transform:translateY(-2px)}
-.btn-main{background:var(--brown);color:var(--paper);box-shadow:0 4px 0 var(--cocoa)}
-.btn-main:hover{box-shadow:0 6px 0 var(--cocoa)}
-.btn-main:active{transform:translateY(2px);box-shadow:0 2px 0 var(--cocoa)}
-.btn-soft{background:var(--paper);color:var(--brown);border:1.5px solid var(--line)}
-.btn-sm{padding:10px 20px;font-size:15px}
+.btn-main{background:var(--text);color:#12131A;box-shadow:0 0 0 1px rgba(255,255,255,.2),0 12px 30px -12px rgba(165,176,255,.6)}
+.btn-main:hover{box-shadow:0 0 0 1px rgba(255,255,255,.3),0 18px 40px -12px rgba(165,176,255,.8)}
+.btn-ghost{background:rgba(255,255,255,.04);color:var(--text);border:1px solid var(--line2)}
+.btn-ghost:hover{background:rgba(255,255,255,.08)}
+.btn-sm{padding:10px 16px;font-size:14.5px;border-radius:11px}
+.btn svg.i{width:18px;height:18px}
 
 /* hero */
-.hero{position:relative;padding:40px 0 90px}
-.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
-@media (max-width:960px){.hero .wrap{grid-template-columns:1fr}}
-.kicker{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;background:var(--paper);border:1.5px solid var(--line);font-size:15px;font-weight:500;color:var(--brown2)}
-.kicker b{width:9px;height:9px;border-radius:50%;background:var(--sage);box-shadow:0 0 0 4px rgba(147,169,138,.25)}
-.hero h1{font-size:clamp(46px,7.2vw,96px);margin:22px 0;color:var(--cocoa)}
-.hero h1 .w{display:inline-block}
-.hero .lead{font-size:clamp(18px,1.7vw,22px);color:var(--brown2);max-width:560px}
-.cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
-.perks{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
-.perks span{padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.5);border:1px dashed var(--caramel);font-size:14px;color:var(--brown)}
+.hero{position:relative;padding:170px 0 60px;overflow:hidden}
+.hero .a1{width:640px;height:420px;background:#7D86F5;top:-120px;right:8%}
+.hero .a2{width:520px;height:380px;background:#58C9AE;top:120px;left:-6%;opacity:.2}
+.hero .wrap{position:relative;z-index:2;text-align:center}
+.tag{display:inline-flex;align-items:center;gap:10px;padding:6px 14px 6px 6px;padding-inline-start:6px;border:1px solid var(--line2);border-radius:999px;background:rgba(255,255,255,.03);font-size:14px;color:var(--muted)}
+.tag b{padding:3px 10px;border-radius:999px;background:rgba(165,176,255,.14);color:var(--acc);font-weight:500;font-size:13px}
+.hero h1{font-size:clamp(38px,6.2vw,86px);margin:26px auto 22px;max-width:1100px}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln>span{display:inline-block}
+.hero p.lead{font-size:clamp(17px,1.6vw,20px);color:var(--muted);max-width:640px;margin:0 auto}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:34px}
+.meta{display:flex;gap:28px;justify-content:center;flex-wrap:wrap;margin-top:28px;color:var(--dim);font-size:14px}
+.meta span{display:flex;align-items:center;gap:8px}
+.meta svg.i{width:16px;height:16px;color:var(--acc2)}
 
-.stage{position:relative;height:600px;display:grid;place-items:center}
-.stage .art{position:absolute;width:min(500px,92%);aspect-ratio:1;border-radius:46% 54% 42% 58%/52% 44% 56% 48%;background:radial-gradient(circle at 30% 30%,#f7d58f,var(--butter) 45%,var(--caramel));opacity:.85;pointer-events:none;animation:morph 12s ease-in-out infinite}
-.stage .art::after{content:"";position:absolute;inset:-28px;border-radius:inherit;border:2px dashed var(--caramel);opacity:.5}
-@keyframes morph{50%{border-radius:58% 42% 54% 46%/44% 58% 42% 56%;transform:rotate(8deg)}}
-.phone{position:relative;z-index:2;width:270px;height:550px;border-radius:44px;background:var(--cocoa);padding:11px;box-shadow:0 40px 80px -30px rgba(43,29,20,.6),0 0 0 2px #4a3426 inset;transform:rotate(-5deg)}
-.screen{width:100%;height:100%;border-radius:34px;background:var(--paper);overflow:hidden;padding:44px 18px 18px;position:relative}
-.notch{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:90px;height:26px;border-radius:20px;background:var(--cocoa)}
-.s-head small{color:var(--muted);font-size:12px}
-.s-head h4{font-family:"Suez One";font-size:24px;font-weight:400;margin-bottom:14px}
-.item{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:16px;background:#fff;margin-bottom:9px;font-size:15px;box-shadow:0 2px 0 var(--line)}
-.box{width:22px;height:22px;border-radius:7px;border:2px solid var(--caramel);display:grid;place-items:center;flex:none;transition:background .3s}
-.box::after{content:"✓";color:#fff;font-size:14px;font-weight:700;transform:scale(0);transition:transform .3s cubic-bezier(.3,1.8,.5,1)}
-.item.done .box{background:var(--sage);border-color:var(--sage)}
-.item.done .box::after{transform:scale(1)}
-.item .t{flex:1;position:relative}
-.item .t::after{content:"";position:absolute;right:0;top:52%;height:2px;width:0;background:var(--muted);transition:width .4s}
-.item.done .t{color:var(--muted)}.item.done .t::after{width:100%}
-.item .who{font-size:11px;padding:2px 8px;border-radius:99px;background:var(--cream);color:var(--brown2)}
-.s-add{margin-top:14px;padding:12px;border-radius:16px;border:2px dashed var(--line);text-align:center;color:var(--muted);font-size:14px}
-.note{position:absolute;z-index:3;padding:12px 16px;border-radius:16px;background:#fff;box-shadow:var(--shadow);font-size:14px;line-height:1.35;max-width:210px}
-.note b{display:block;font-size:13px;color:var(--terra)}
-.n1{top:9%;right:2%;transform:rotate(4deg)}
-.n2{bottom:12%;left:0;transform:rotate(-4deg);background:var(--butter)}
-.n2 b{color:var(--brown)}
-.n3{top:42%;left:-2%;transform:rotate(-3deg)}
-.scribble{position:absolute;z-index:3;font-size:30px;color:var(--terra);bottom:2%;right:6%;transform:rotate(-6deg)}
-@media (max-width:520px){.phone{width:240px;height:490px}.item{font-size:13.5px;padding:10px 12px}.n1{right:0;top:0;max-width:180px}.n2{left:0;bottom:4%}.n3{display:none}.stage{height:540px}.scribble{display:none}}
-.ribbon-wrap{overflow:hidden;padding:14px 0}
+/* hero devices */
+.fan{position:relative;height:620px;margin-top:70px;perspective:1800px}
+.fan .floor{position:absolute;left:50%;bottom:30px;width:80%;height:160px;transform:translateX(-50%);background:radial-gradient(ellipse at center,rgba(165,176,255,.28),transparent 70%);filter:blur(30px)}
+.device{position:absolute;border-radius:50px;padding:9px;background:linear-gradient(160deg,#2B2F40,#0D0E14);box-shadow:0 0 0 1px rgba(255,255,255,.1) inset,0 50px 100px -30px rgba(0,0,0,.75),0 30px 60px -30px rgba(120,130,255,.35)}
+.device img{border-radius:42px;width:100%;height:auto}
+.device::after{content:"";position:absolute;inset:9px;border-radius:42px;background:linear-gradient(125deg,rgba(255,255,255,.09),transparent 35%);pointer-events:none}
+.fan .device{width:280px;left:50%;top:0;transform-style:preserve-3d;will-change:transform}
+.fan .d1{z-index:3;margin-left:-140px}
+.fan .d2{z-index:2;margin-left:-140px}
+.fan .d3{z-index:2;margin-left:-140px}
+.fan .d4,.fan .d5{z-index:1;margin-left:-140px}
+@media (max-width:700px){.fan{height:460px}.fan .device{width:210px;margin-left:-105px!important;border-radius:38px;padding:7px}.fan .device img,.fan .device::after{border-radius:32px}.fan .d4,.fan .d5{display:none}}
 
-/* marquee */
-.ribbon{background:var(--brown);color:var(--cream);padding:18px 0;overflow:hidden;transform:rotate(-1.2deg);margin:0 -20px;box-shadow:0 10px 30px -15px rgba(43,29,20,.5)}
-.track{display:flex;width:max-content;animation:mq 34s linear infinite;font-family:"Suez One";font-size:24px}
-.track span{display:flex;align-items:center;gap:28px;padding-inline-end:28px}.track span::after{content:"✦";color:var(--butter)}
-@keyframes mq{to{transform:translateX(50%)}}
+/* strip */
+.strip{border-block:1px solid var(--line);background:var(--bg2)}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.strip .cell{padding:30px 24px;border-inline-start:1px solid var(--line)}
+.strip .cell:first-child{border-inline-start:0}
+.strip .n{font-family:Rubik;font-size:34px;font-weight:600;letter-spacing:-.02em}
+.strip p{color:var(--muted);font-size:14.5px}
+@media (max-width:800px){.strip .wrap{grid-template-columns:1fr 1fr}.strip .cell:nth-child(3){border-inline-start:0}.strip .cell{border-top:1px solid var(--line)}.strip .cell:nth-child(-n+2){border-top:0}}
 
 section{position:relative}
-.sec{padding:120px 0}
-.eyebrow{display:inline-block;font-size:30px;color:var(--terra);transform:rotate(-2deg);margin-bottom:6px}
-.h2{font-size:clamp(36px,5vw,64px);max-width:880px}
-.sub{color:var(--brown2);font-size:19px;max-width:640px;margin-top:16px}
+.sec{padding:140px 0}
+.head{max-width:760px}
+.head .mono{display:block;margin-bottom:18px;color:var(--acc)}
+.h2{font-size:clamp(34px,4.8vw,60px)}
+.sub{color:var(--muted);font-size:18.5px;margin-top:18px;max-width:620px}
 
-/* accessible */
-.access{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:56px}
-.acc{padding:34px;border-radius:var(--r);background:var(--paper);box-shadow:var(--shadow);position:relative;overflow:hidden}
-.acc .big{font-family:"Suez One";font-size:56px;line-height:1;color:var(--caramel)}
-.acc h3{font-size:25px;margin:14px 0 8px}
-.acc p{color:var(--brown2)}
-.acc.dark{background:var(--brown);color:var(--cream)}.acc.dark p{color:#e3cfb7}.acc.dark .big{color:var(--butter)}
-.then-now{display:flex;gap:10px;align-items:center;margin-top:18px;font-size:15px}
-.then-now s{color:var(--muted)}.then-now b{background:var(--butter);color:var(--cocoa);padding:2px 10px;border-radius:8px}
-@media (max-width:900px){.access{grid-template-columns:1fr}}
+/* ===== showcase ===== */
+.show{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:40px}
+.chapters{position:relative}
+.chapter{min-height:92vh;display:flex;flex-direction:column;justify-content:center;padding:60px 0;opacity:.28;transition:opacity .6s var(--ease)}
+.chapter.on{opacity:1}
+.chapter .top{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.chapter .top img{width:52px;height:52px;border-radius:14px;box-shadow:0 0 0 1px var(--line2)}
+.chapter .kind{font-size:14px;color:var(--c,var(--acc));font-weight:500}
+.chapter .idx{margin-inline-start:auto}
+.chapter h3{font-size:clamp(34px,3.6vw,50px);margin-bottom:16px}
+.chapter p{color:var(--muted);font-size:18px;max-width:500px}
+.chapter ul{list-style:none;margin-top:26px;display:grid;gap:12px}
+.chapter li{display:flex;gap:12px;align-items:center;font-size:16px}
+.chapter li .dot{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 14%,transparent);color:var(--c)}
+.chapter li svg.i{width:16px;height:16px}
+.chapter .pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:26px}
+.chapter .pills span{font-size:13px;padding:5px 12px;border-radius:8px;border:1px solid var(--line2);color:var(--muted)}
 
-/* ideas */
-.ideas{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:56px}
-.idea{border-radius:var(--r);background:var(--paper);box-shadow:var(--shadow);overflow:hidden;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
-.idea:hover{transform:translateY(-8px) rotate(-1deg)}
-.idea:nth-child(even):hover{transform:translateY(-8px) rotate(1deg)}
-.idea .pic{aspect-ratio:1/0.82;background:var(--cream);overflow:hidden}
-.idea .pic img{width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply;transition:transform .6s}
-.idea:hover .pic img{transform:scale(1.06)}
-.idea .body{padding:20px 22px 24px}
-.idea h3{font-size:22px;margin-bottom:6px}
-.idea p{color:var(--brown2);font-size:15.5px}
-.idea .quote{display:block;margin-top:10px;font-size:24px;color:var(--terra);line-height:1.1}
-@media (max-width:1050px){.ideas{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:560px){.ideas{grid-template-columns:1fr}}
-.more-ideas{margin-top:34px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
-.more-ideas span{padding:9px 16px;border-radius:999px;background:var(--paper);border:1.5px solid var(--line);font-size:15px}
+.stage{position:sticky;top:0;height:100vh;display:grid;place-items:center}
+.stage .glow{position:absolute;width:520px;height:520px;border-radius:50%;filter:blur(100px);opacity:.35;background:var(--sc,#A5B0FF);transition:background .8s var(--ease)}
+.stage .ring{position:absolute;width:600px;height:600px;border-radius:50%;border:1px solid var(--line)}
+.stage .ring.r2{width:760px;height:760px;opacity:.6}
+.stage .ring::before{content:"";position:absolute;top:-4px;left:50%;width:8px;height:8px;border-radius:50%;background:var(--sc,#A5B0FF);box-shadow:0 0 16px var(--sc,#A5B0FF);transition:background .8s}
+.slot{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
+.slot .device{position:relative;width:min(300px,30vh)}
+.slot .device.back{position:absolute;width:min(250px,25vh);transform:translate(-150px,40px) rotate(-8deg);opacity:.9;filter:saturate(.9)}
+.slot .tablet{width:min(620px,92%);border-radius:34px;padding:12px}
+.slot .tablet img,.slot .tablet::after{border-radius:24px}
+.slot .tablet::after{inset:12px}
+.progress{position:absolute;bottom:42px;left:50%;transform:translateX(-50%);display:flex;gap:10px;z-index:5}
+.progress button{width:38px;height:38px;border-radius:11px;border:1px solid var(--line2);background:var(--panel);padding:3px;cursor:pointer;opacity:.45;transition:opacity .3s,transform .3s,border-color .3s}
+.progress button img{border-radius:8px;width:100%;height:100%;object-fit:cover}
+.progress button.on{opacity:1;transform:translateY(-4px);border-color:var(--sc)}
+.m-shot{display:none}
+@media (max-width:900px){
+  .show{grid-template-columns:1fr}.stage{display:none}
+  .chapter{min-height:auto;opacity:1;padding:40px 0 70px;border-bottom:1px solid var(--line)}
+  .m-shot{display:block;position:relative;margin:0 auto 34px;width:min(250px,70%)}
+  .m-shot .device{position:relative;width:100%}
+  .m-shot.tab{width:100%}
+}
 
-/* work */
-.work{background:var(--cocoa);color:var(--cream);border-radius:48px;margin:0 12px;padding:110px 0}
-.work .eyebrow{color:var(--butter)}.work .sub{color:#d6c1a8}
-.apps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
-.app{border-radius:var(--r);background:#3a2a1f;overflow:hidden;border:1px solid rgba(255,255,255,.07);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
-.app:hover{transform:translateY(-8px)}
-.app .top{position:relative;height:210px;display:grid;place-items:center;overflow:hidden}
-.app .top img{width:108px;height:108px;border-radius:26px;box-shadow:0 20px 40px -10px rgba(0,0,0,.45);position:relative;z-index:2;transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
-.app:hover .top img{transform:scale(1.08) rotate(-4deg)}
-.app .chip{position:absolute;z-index:3;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.92);color:var(--cocoa);font-size:12.5px;font-weight:600;box-shadow:0 8px 20px -8px rgba(0,0,0,.4);white-space:nowrap}
-.app .c1{top:22px;right:18px;transform:rotate(4deg)}.app .c2{bottom:24px;left:16px;transform:rotate(-4deg)}
-.app .body{padding:24px 26px 28px}
-.app .for{font-size:13px;color:var(--butter);font-weight:600;letter-spacing:.02em}
-.app h3{font-size:26px;margin:6px 0 8px;color:#fff}
-.app p{color:#d6c1a8;font-size:15.5px}
-.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px}
-.tags span{font-size:12.5px;padding:4px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.16);color:#eadbc8}
-.t-ws{background:linear-gradient(135deg,#f2f2ef,#e5e2da)}
-.t-ws::before{content:"";position:absolute;inset:0;background:
-  linear-gradient(90deg,transparent 0 18%,rgba(214,59,47,.16) 18% 30%,transparent 30% 52%,rgba(48,96,214,.16) 52% 64%,transparent 64% 80%,rgba(40,140,80,.16) 80% 92%,transparent 92%)}
-.t-ma{background:radial-gradient(circle at 50% 60%,#3b2e1c,#0b0a09 70%)}
-.t-ma::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0 22px,rgba(201,162,83,.07) 22px 24px)}
-.t-gy{background:radial-gradient(circle at 50% 55%,#2c3a12,#07090f 70%)}
-.t-en{background:linear-gradient(135deg,#ffe7b8,#ffc9a8)}
-.t-se{background:linear-gradient(135deg,#3f5bf2,#2a3bd0)}
-.t-ci{background:linear-gradient(135deg,#eaf4fd,#cfe5fa)}
-@media (max-width:980px){.apps{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:620px){.apps{grid-template-columns:1fr}.work{border-radius:32px;margin:0 6px}}
+/* ideas bento */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:60px}
+.tile{position:relative;grid-column:span 2;padding:28px;border-radius:var(--r);background:var(--panel);border:1px solid var(--line);overflow:hidden;min-height:230px;display:flex;flex-direction:column;transition:border-color .3s,transform .4s var(--ease)}
+.tile:hover{border-color:var(--line2);transform:translateY(-4px)}
+.tile.w3{grid-column:span 3}
+.tile .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 14%,transparent);color:var(--c);margin-bottom:auto}
+.tile h3{font-size:22px;margin:26px 0 8px}
+.tile p{color:var(--muted);font-size:15.5px}
+.tile .q{margin-top:14px;font-size:14px;color:var(--c);font-weight:500}
+.tile .spot{position:absolute;inset:0;background:radial-gradient(360px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.06),transparent 45%);opacity:0;transition:opacity .3s;pointer-events:none}
+.tile:hover .spot{opacity:1}
+.tile .mini{position:absolute;inset-inline-end:22px;top:24px;display:flex;flex-direction:column;gap:6px;width:150px}
+.tile .mini i{display:flex;align-items:center;gap:8px;height:28px;padding:0 10px;border-radius:8px;background:rgba(255,255,255,.04);border:1px solid var(--line);font-style:normal;font-size:12px;color:var(--muted)}
+.tile .mini i b{width:12px;height:12px;border-radius:4px;border:1.5px solid var(--dim);flex:none}
+.tile .mini i.ok b{background:var(--c);border-color:var(--c)}
+.tile .mini i.ok{color:var(--dim);text-decoration:line-through}
+@media (max-width:980px){.bento{grid-template-columns:1fr 1fr}.tile,.tile.w3{grid-column:span 1}}
+@media (max-width:620px){.bento{grid-template-columns:1fr}.tile .mini{display:none}}
 
-/* steps */
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px;position:relative}
-.step{padding:34px 30px;border-radius:var(--r);background:var(--paper);box-shadow:var(--shadow);position:relative}
-.step .n{width:56px;height:56px;border-radius:18px;display:grid;place-items:center;font-family:"Suez One";font-size:28px;color:var(--paper);margin-bottom:20px;transform:rotate(-6deg)}
-.step:nth-child(1) .n{background:var(--terra)}.step:nth-child(2) .n{background:var(--caramel)}.step:nth-child(3) .n{background:var(--sage)}
-.step h3{font-size:25px;margin-bottom:8px}.step p{color:var(--brown2)}
-.step .hand{display:block;font-size:24px;color:var(--terra);margin-top:12px}
-@media (max-width:900px){.steps{grid-template-columns:1fr}}
+/* why */
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:60px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.why>div{background:var(--bg);padding:38px 32px}
+.why .big{font-family:Rubik;font-size:46px;font-weight:600;letter-spacing:-.03em;line-height:1}
+.why h3{font-size:20px;margin:16px 0 8px}
+.why p{color:var(--muted);font-size:15.5px}
+@media (max-width:860px){.why{grid-template-columns:1fr}}
+
+/* process */
+.steps{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:70px}
+.steps .track{position:absolute;top:21px;inset-inline:22px;height:1px;background:var(--line2)}
+.steps .track i{position:absolute;inset:0;background:var(--grad);transform:scaleX(0);transform-origin:right}
+.step{position:relative}
+.step .n{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--panel2);border:1px solid var(--line2);font-family:"JetBrains Mono";font-size:14px;color:var(--acc);margin-bottom:24px;position:relative;z-index:2}
+.step h3{font-size:21px;margin-bottom:8px}
+.step p{color:var(--muted);font-size:15.5px}
+.step .w{display:inline-block;margin-top:12px}
+@media (max-width:900px){.steps{grid-template-columns:1fr 1fr;row-gap:40px}.steps .track{display:none}}
+@media (max-width:560px){.steps{grid-template-columns:1fr}}
 
 /* faq */
-.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:start}
-@media (max-width:900px){.faq-grid{grid-template-columns:1fr}}
-.faq{display:grid;gap:12px}
-details{border-radius:22px;background:var(--paper);box-shadow:var(--shadow);padding:4px 26px}
-summary{cursor:pointer;list-style:none;padding:20px 0;font-weight:600;font-size:18px;display:flex;justify-content:space-between;gap:20px;align-items:center}
+.faq-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:start}
+@media (max-width:900px){.faq-grid{grid-template-columns:1fr;gap:30px}}
+.faq{border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:24px 0;font-weight:500;font-size:18px;display:flex;justify-content:space-between;gap:20px;align-items:center}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";flex:none;width:32px;height:32px;border-radius:50%;background:var(--cream);display:grid;place-items:center;font-size:22px;color:var(--brown);transition:transform .3s,background .3s}
-details[open] summary::after{transform:rotate(45deg);background:var(--butter)}
-details p{color:var(--brown2);padding-bottom:22px}
+summary .pm{width:28px;height:28px;border-radius:8px;border:1px solid var(--line2);display:grid;place-items:center;flex:none;transition:transform .3s var(--ease),background .3s}
+summary .pm svg.i{width:14px;height:14px}
+details[open] summary .pm{transform:rotate(45deg);background:var(--panel2)}
+details p{color:var(--muted);padding:0 0 24px;max-width:620px}
 
 /* contact */
-.contact{padding:40px 0 120px}
-.card{position:relative;border-radius:44px;background:var(--terra);color:var(--paper);padding:70px 60px;display:grid;grid-template-columns:1fr 1fr;gap:50px;overflow:hidden}
-.card::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:var(--caramel);opacity:.5;left:-120px;bottom:-200px}
-.card::after{content:"";position:absolute;width:180px;height:180px;border-radius:50%;background:var(--butter);opacity:.6;left:30%;top:-70px}
-.card>*{position:relative;z-index:2}
-.card h2{font-size:clamp(40px,5.5vw,72px)}
-.card .sub{color:#fde7d9}
-.card .hand{font-size:34px;color:var(--butter);display:block;margin-top:20px;transform:rotate(-3deg)}
-form{display:grid;gap:12px;background:var(--paper);padding:28px;border-radius:30px;color:var(--cocoa);box-shadow:0 30px 60px -30px rgba(43,29,20,.6)}
-form label{font-size:14px;font-weight:600;color:var(--brown2)}
-input,select,textarea{width:100%;padding:14px 16px;border-radius:14px;border:1.5px solid var(--line);background:#fff;color:var(--cocoa);font:inherit;font-size:16px;outline:none;transition:border-color .2s,box-shadow .2s}
-input:focus,select:focus,textarea:focus{border-color:var(--caramel);box-shadow:0 0 0 4px rgba(201,138,75,.18)}
-textarea{min-height:96px;resize:vertical}
-form .btn{justify-content:center;width:100%;margin-top:4px}
-.small{font-size:13px;color:var(--muted);text-align:center}
-@media (max-width:900px){.card{grid-template-columns:1fr;padding:46px 22px;border-radius:32px}}
+.cta{position:relative;border-radius:32px;border:1px solid var(--line2);background:linear-gradient(160deg,#20243A,#171A25 60%);padding:72px 64px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.cta .aurora{width:520px;height:420px;background:#7D86F5;top:-200px;left:-120px;opacity:.3}
+.cta>*:not(.aurora){position:relative;z-index:2;min-width:0}
+.cta h2{font-size:clamp(36px,4.6vw,58px)}
+form{display:grid;gap:12px}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+input,select,textarea{width:100%;padding:15px 16px;border-radius:12px;border:1px solid var(--line2);background:rgba(10,11,16,.55);color:var(--text);font:inherit;font-size:16px;outline:none;transition:border-color .2s,box-shadow .2s}
+input::placeholder,textarea::placeholder{color:var(--dim)}
+input:focus,select:focus,textarea:focus{border-color:var(--acc);box-shadow:0 0 0 4px rgba(165,176,255,.14)}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:18px 50%,24px 50%;background-size:6px 6px;background-repeat:no-repeat}
+textarea{min-height:110px;resize:vertical}
+.small{font-size:13px;color:var(--dim)}
+@media (max-width:900px){.cta{grid-template-columns:1fr;padding:44px 22px;border-radius:24px}.f-row{grid-template-columns:1fr}}
 
-footer{padding:30px 0 40px;color:var(--muted);font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;align-items:center}
+footer{border-top:1px solid var(--line);padding:34px 0;margin-top:120px;color:var(--dim);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
 
-.wa{position:fixed;bottom:20px;left:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 24px -6px rgba(37,211,102,.55);transition:transform .2s}
-.wa:hover{transform:scale(1.08)}
-.wa svg{width:30px;height:30px;fill:#fff}
+.wa{position:fixed;bottom:20px;left:20px;z-index:60;width:54px;height:54px;border-radius:16px;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(37,211,102,.5);transition:transform .25s var(--ease)}
+.wa:hover{transform:translateY(-3px)}
+.wa svg{width:28px;height:28px;fill:#fff}
 
-.js .reveal{opacity:0;transform:translateY(40px)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}}
+.js .rv{opacity:0;transform:translateY(36px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 <script>document.documentElement.classList.add('js')</script>
 
-<nav id="nav">
-  <div class="wrap">
-    <a href="#top" class="logo"><i>A</i>Appi</a>
+<!-- icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.94 1.94 0 0 0 3.4 0"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-dumbbell" viewBox="0 0 24 24"><path d="M6.5 6.5v11M17.5 6.5v11M3 9v6M21 9v6M6.5 12h11"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 17l.7 1.8L21.5 19.5l-1.8.7L19 22l-.7-1.8-1.8-.7 1.8-.7z"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24"><path d="m17 2 4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2M7 12h10"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M19 10a7 7 0 0 1-14 0M12 19v3"/></symbol>
+  <symbol id="i-game" viewBox="0 0 24 24"><path d="M6 12h4M8 10v4M15 13h.01M18 11h.01"/><rect x="2" y="6" width="20" height="12" rx="4"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24"><path d="M3 9l1.5-5h15L21 9M3 9h18M3 9v11h18V9M9 20v-6h6v6"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></symbol>
+</svg>
+
+<nav>
+  <div class="wrap bar">
+    <a href="#top" class="logo" aria-label="Appi">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A5B0FF"/><stop offset="1" stop-color="#8DE3CB"/></linearGradient></defs><rect x="1" y="1" width="30" height="30" rx="9" fill="url(#lg)"/><path d="M10 22 16 9l6 13M12.5 17h7" stroke="#14161F" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Appi
+    </a>
     <ul>
+      <li><a href="#work">עבודות</a></li>
       <li><a href="#ideas">מה אפשר לבנות</a></li>
-      <li><a href="#work">עבודות שלנו</a></li>
-      <li><a href="#how">איך זה עובד</a></li>
+      <li><a href="#process">תהליך</a></li>
       <li><a href="#faq">שאלות</a></li>
     </ul>
-    <a href="#contact" class="btn btn-main btn-sm">יש לי רעיון</a>
+    <a href="#contact" class="btn btn-main btn-sm">בואו נדבר</a>
   </div>
 </nav>
 
 <header class="hero" id="top">
+  <div class="bg-grid"></div>
+  <div class="aurora a1"></div><div class="aurora a2"></div>
   <div class="wrap">
-    <div>
-      <span class="kicker hero-in"><b></b>אפליקציות לאנשים רגילים. באמת.</span>
-      <h1><span class="w">גם</span> <span class="w">לך</span> <span class="w">מגיעה</span> <span class="w"><span class="mark">אפליקציה.</span></span></h1>
-      <p class="lead hero-in">פעם אפליקציה הייתה פרויקט של חברות גדולות עם תקציבים ענקיים. היום היא <strong>נגישה לכל אחד</strong>: למשפחה, למאמן הכושר, למספרה ליד הבית, ולרעיון שמסתובב לך בראש כבר שנתיים.</p>
-      <div class="cta-row hero-in">
-        <a href="#contact" class="btn btn-main">ספרו לנו על הרעיון ←</a>
-        <a href="#ideas" class="btn btn-soft">תנו לי השראה</a>
-      </div>
-      <div class="perks hero-in">
-        <span>💸 מחיר נגיש</span><span>🙅‍♂️ בלי לדעת קוד</span><span>📱 אייפון + אנדרואיד</span><span>🤝 אנחנו מטפלים בהכול</span>
-      </div>
+    <span class="tag h-in"><b>חדש</b>פיתוח אפליקציות מואץ AI, במחיר נגיש</span>
+    <h1>
+      <span class="ln"><span>אפליקציה אמיתית לעסק שלך.</span></span>
+      <span class="ln"><span class="grad">במחיר שמתאים לכל אחד.</span></span>
+    </h1>
+    <p class="lead h-in">מאפיון ועיצוב, דרך פיתוח ושרתים, ועד App Store ו-Google Play. אתם מביאים את הרעיון, אנחנו מוסרים אפליקציה עובדת, בשבועות ולא בחודשים.</p>
+    <div class="cta-row h-in">
+      <a href="#contact" class="btn btn-main">ספרו לנו על הרעיון <svg class="i"><use href="#i-arrow"/></svg></a>
+      <a href="#work" class="btn btn-ghost">לעבודות שלנו</a>
+    </div>
+    <div class="meta h-in">
+      <span><svg class="i"><use href="#i-check"/></svg>iOS · Android · Web</span>
+      <span><svg class="i"><use href="#i-check"/></svg>מחיר סגור מראש</span>
+      <span><svg class="i"><use href="#i-check"/></svg>הקוד רשום על שמכם</span>
     </div>
 
-    <div class="stage" id="stage">
-      <div class="art" aria-hidden="true"></div>
-      <div class="note n1"><b>אמא 👩</b>מי לקח את החלב האחרון ולא כתב ברשימה?! 🥛</div>
-      <div class="phone" id="phone">
-        <div class="screen">
-          <div class="notch"></div>
-          <div class="s-head"><small>יום שישי · משפחת כהן</small><h4>רשימת קניות 🛒</h4></div>
-          <div class="item"><span class="box"></span><span class="t">חלב (שניים!)</span><span class="who">אבא</span></div>
-          <div class="item"><span class="box"></span><span class="t">חלה לשבת</span><span class="who">נועה</span></div>
-          <div class="item"><span class="box"></span><span class="t">במבה × 4</span><span class="who">איתי</span></div>
-          <div class="item"><span class="box"></span><span class="t">עגבניות</span><span class="who">אמא</span></div>
-          <div class="item"><span class="box"></span><span class="t">אוכל לכלב 🐶</span><span class="who">כולם</span></div>
-          <div class="s-add">+ הוסיפו פריט</div>
-        </div>
-      </div>
-      <div class="note n3"><b>תזכורת ⏰</b>הסופר נסגר בעוד שעה</div>
-      <div class="note n2"><b>איתי 👦</b>הוספתי במבה. סתם. 4 במבות.</div>
-      <span class="scribble hand">← ככה פשוט</span>
+    <div class="fan" id="fan">
+      <div class="floor"></div>
+      <div class="device d5"><img src="img/screens/cinch.jpg" alt="מסך מתוך Cinch"></div>
+      <div class="device d4"><img src="img/screens/workshift.jpg" alt="מסך מתוך WorkShift"></div>
+      <div class="device d3"><img src="img/screens/semester.jpg" alt="מסך מתוך סמסטר"></div>
+      <div class="device d2"><img src="img/screens/gym.jpg" alt="מסך מתוך Y·GYM"></div>
+      <div class="device d1"><img src="img/screens/michael.jpg" alt="מסך מתוך אפליקציית המספרה של מיכאל"></div>
     </div>
   </div>
 </header>
 
-<div class="ribbon-wrap"><div class="ribbon" aria-hidden="true">
-  <div class="track">
-    <span>בלי לדעת קוד</span><span>בלי שרתים</span><span>בלי כאב ראש</span><span>במחיר נגיש</span><span>אייפון ואנדרואיד</span><span>מרעיון לאפליקציה</span>
-    <span>בלי לדעת קוד</span><span>בלי שרתים</span><span>בלי כאב ראש</span><span>במחיר נגיש</span><span>אייפון ואנדרואיד</span><span>מרעיון לאפליקציה</span>
-  </div>
-</div></div>
-
-<section class="sec" id="why">
+<div class="strip">
   <div class="wrap">
-    <span class="eyebrow hand reveal">אז מה השתנה?</span>
-    <h2 class="h2 reveal">אפליקציה כבר לא עולה <span class="mark">כמו דירה.</span></h2>
-    <p class="sub reveal">כלי ה-AI החדשים שינו את חוקי המשחק. מה שדרש צוות שלם וחודשים של עבודה, אנחנו עושים מהר יותר. החיסכון עובר אליכם, וזה מה שהופך את זה לנגיש.</p>
-    <div class="access">
-      <div class="acc reveal"><div class="big">⚡</div><h3>מהר יותר</h3><p>אפליקציה פשוטה יכולה להיות אצלכם בטלפון תוך ימים, לא חודשים.</p>
-        <div class="then-now"><s>חצי שנה</s> ← <b>שבועות</b></div></div>
-      <div class="acc dark reveal"><div class="big">₪</div><h3>במחיר נגיש</h3><p>לא צריך משקיעים ולא הלוואה. מחיר הוגן שסוגרים מראש, בלי הפתעות ובלי שעון שרץ.</p>
-        <div class="then-now" style="color:#e3cfb7"><s style="color:#b09378">מאות אלפים</s> ← <b>נגיש לכל אחד</b></div></div>
-      <div class="acc reveal"><div class="big">🧘</div><h3>בלי כאב ראש</h3><p>שרתים, App Store, Google Play, אבטחה, עדכונים. כל המילים המפחידות האלה? עלינו.</p>
-        <div class="then-now"><s>"איך מעלים לחנות?"</s> ← <b>כבר עלה</b></div></div>
+    <div class="cell rv"><div class="n"><span class="count" data-to="6">0</span></div><p>אפליקציות שבנינו ועובדות</p></div>
+    <div class="cell rv"><div class="n">2–6</div><p>שבועות מרעיון להשקה</p></div>
+    <div class="cell rv"><div class="n"><span class="count" data-to="3">0</span></div><p>פלטפורמות: iOS, Android, Web</p></div>
+    <div class="cell rv"><div class="n"><span class="count" data-to="100">0</span>%</div><p>בעלות שלכם על הקוד</p></div>
+  </div>
+</div>
+
+<!-- ===== SHOWCASE ===== -->
+<section class="sec" id="work" style="padding-bottom:40px">
+  <div class="wrap">
+    <div class="head">
+      <span class="mono rv">SELECTED WORK / 06</span>
+      <h2 class="h2 rv">אפליקציות שכבר <span class="grad">עובדות בשטח.</span></h2>
+      <p class="sub rv">כל אחת התחילה משיחה אחת עם בעל עסק או עם רעיון. גללו כדי לראות מה בנינו.</p>
+    </div>
+
+    <div class="show">
+      <div class="chapters">
+        <article class="chapter" data-c="#D9B26A" style="--c:#D9B26A">
+          <div class="m-shot"><div class="device"><img src="img/screens/michael.jpg" alt="" loading="lazy"></div></div>
+          <div class="top"><img src="img/apps/michael.jpg" alt="הלוגו של Michael Akav"><span class="kind">מספרה · זימון תורים</span><span class="mono idx">01</span></div>
+          <h3>המספרה של מיכאל</h3>
+          <p>אפליקציה לניהול מספרה: הלקוחות קובעים תור לבד, מיכאל מאשר בלחיצה, וכל היומן, הלקוחות והשירותים נמצאים במקום אחד.</p>
+          <ul>
+            <li><span class="dot"><svg class="i"><use href="#i-cal"/></svg></span>קביעת תור בשלושה צעדים</li>
+            <li><span class="dot"><svg class="i"><use href="#i-bell"/></svg></span>אישור בקשות ותזכורות אוטומטיות</li>
+            <li><span class="dot"><svg class="i"><use href="#i-users"/></svg></span>ניהול לקוחות, שירותים ושעות פעילות</li>
+          </ul>
+          <div class="pills"><span>iOS</span><span>Android</span><span>Sign in with Apple</span><span>פאנל ניהול</span></div>
+        </article>
+
+        <article class="chapter" data-c="#C8F25A" style="--c:#C8F25A">
+          <div class="m-shot"><div class="device"><img src="img/screens/gym.jpg" alt="" loading="lazy"></div></div>
+          <div class="top"><img src="img/apps/gym.jpg" alt="האייקון של Y·GYM"><span class="kind">כושר · אימונים ותזונה</span><span class="mono idx">02</span></div>
+          <h3>Y·GYM</h3>
+          <p>יומן אימונים חכם: מציג את האימון הבא, זוכר מה הרמתם בפעם הקודמת, עוקב אחרי תזונה וממליץ מתי להעלות משקל.</p>
+          <ul>
+            <li><span class="dot"><svg class="i"><use href="#i-dumbbell"/></svg></span>תוכנית אימונים ורישום סט בלחיצה</li>
+            <li><span class="dot"><svg class="i"><use href="#i-chart"/></svg></span>מעקב התקדמות, שיאים ותזונה יומית</li>
+            <li><span class="dot"><svg class="i"><use href="#i-spark"/></svg></span>מאמן AI שמנתח וידאו של התרגיל</li>
+          </ul>
+          <div class="pills"><span>iOS</span><span>AI</span><span>גרפים</span><span>עובד גם בלי אינטרנט</span></div>
+        </article>
+
+        <article class="chapter" data-c="#8FB0FF" style="--c:#8FB0FF">
+          <div class="m-shot"><div class="device"><img src="img/screens/workshift.jpg" alt="" loading="lazy"></div></div>
+          <div class="top"><img src="img/apps/workshift.jpg" alt="האייקון של WorkShift"><span class="kind">צוותים · סידור עבודה</span><span class="mono idx">03</span></div>
+          <h3>WorkShift</h3>
+          <p>הסידור של כל הצוות בכיס של כל אחד. הסדרן בונה את החודש בטלפון, כולם רואים מיד, והחלפות ואילוצים קורים בתוך האפליקציה.</p>
+          <ul>
+            <li><span class="dot"><svg class="i"><use href="#i-cal"/></svg></span>בניית סידור חודשי מהטלפון</li>
+            <li><span class="dot"><svg class="i"><use href="#i-swap"/></svg></span>בקשות החלפה ואילוצים עם אישור</li>
+            <li><span class="dot"><svg class="i"><use href="#i-bell"/></svg></span>התראה לכל העובדים ברגע הפרסום</li>
+          </ul>
+          <div class="pills"><span>iOS</span><span>Android</span><span>עברית + English</span><span>כניסה ב-SMS</span></div>
+        </article>
+
+        <article class="chapter" data-c="#FF8A80" style="--c:#FF8A80">
+          <div class="m-shot"><div class="device"><img src="img/screens/semester.jpg" alt="" loading="lazy"></div></div>
+          <div class="top"><img src="img/apps/semester.jpg" alt="האייקון של סמסטר"><span class="kind">סטודנטים · ניהול לימודים</span><span class="mono idx">04</span></div>
+          <h3>סמסטר</h3>
+          <p>כל התואר במקום אחד: השיעור הבא, משימות היום, מטלות ומבחנים. מעלים צילום של מערכת השעות והאפליקציה מסדרת הכול לבד.</p>
+          <ul>
+            <li><span class="dot"><svg class="i"><use href="#i-book"/></svg></span>קורסים, מטלות ומבחנים בתצוגה אחת</li>
+            <li><span class="dot"><svg class="i"><use href="#i-scan"/></svg></span>סריקה חכמה של מערכת שעות וסילבוס</li>
+            <li><span class="dot"><svg class="i"><use href="#i-mic"/></svg></span>הקלטת משימות בקול</li>
+          </ul>
+          <div class="pills"><span>iOS</span><span>iPad</span><span>AI</span></div>
+        </article>
+
+        <article class="chapter" data-c="#7FD9A6" style="--c:#7FD9A6">
+          <div class="m-shot"><div class="device"><img src="img/screens/cinch.jpg" alt="" loading="lazy"></div></div>
+          <div class="top"><img src="img/apps/cinch.jpg" alt="האייקון של Cinch"><span class="kind">כסף · מעקב מנויים</span><span class="mono idx">05</span></div>
+          <h3>Cinch</h3>
+          <p>מוצאת את כל המנויים שאתם משלמים עליהם, מתריעה לפני חידוש או סוף תקופת ניסיון, ומראה איפה אפשר לחסוך. זמינה ב-Google Play.</p>
+          <ul>
+            <li><span class="dot"><svg class="i"><use href="#i-scan"/></svg></span>זיהוי מנויים אוטומטי מהקבלות</li>
+            <li><span class="dot"><svg class="i"><use href="#i-bell"/></svg></span>התראה לפני כל חיוב</li>
+            <li><span class="dot"><svg class="i"><use href="#i-card"/></svg></span>מנוי פרימיום בתוך האפליקציה</li>
+          </ul>
+          <div class="pills"><span>Android</span><span>iOS</span><span>תשלומים</span><span>Google Play</span></div>
+        </article>
+
+        <article class="chapter" data-c="#B9A6FF" style="--c:#B9A6FF">
+          <div class="m-shot tab"><div class="device tablet"><img src="img/screens/english.jpg" alt="" loading="lazy"></div></div>
+          <div class="top"><img src="img/apps/english.jpg" alt="הדמות של English Buddy"><span class="kind">חינוך · ילדים 4–6</span><span class="mono idx">06</span></div>
+          <h3>English Buddy</h3>
+          <p>אנגלית לילדים עם חבר שמדבר, מקשיב ומשחק. הילד בוחר דמות, משוחח איתה ולומד מילים דרך משחקים קצרים.</p>
+          <ul>
+            <li><span class="dot"><svg class="i"><use href="#i-mic"/></svg></span>שיחה קולית עם דמות AI</li>
+            <li><span class="dot"><svg class="i"><use href="#i-game"/></svg></span>משחקים ושיעורים של 10 דקות</li>
+            <li><span class="dot"><svg class="i"><use href="#i-star"/></svg></span>התאמה לגיל ולרמה של הילד</li>
+          </ul>
+          <div class="pills"><span>Web</span><span>טאבלט</span><span>זיהוי דיבור</span><span>AI</span></div>
+        </article>
+      </div>
+
+      <div class="stage" id="stage">
+        <div class="ring r2"></div><div class="ring"></div><div class="glow"></div>
+        <div class="slot"><div class="device back"><img src="img/screens/michael2.jpg" alt=""></div><div class="device"><img src="img/screens/michael.jpg" alt=""></div></div>
+        <div class="slot"><div class="device back"><img src="img/screens/gym2.jpg" alt=""></div><div class="device"><img src="img/screens/gym.jpg" alt=""></div></div>
+        <div class="slot"><div class="device"><img src="img/screens/workshift.jpg" alt=""></div></div>
+        <div class="slot"><div class="device"><img src="img/screens/semester.jpg" alt=""></div></div>
+        <div class="slot"><div class="device back"><img src="img/screens/cinch2.jpg" alt=""></div><div class="device"><img src="img/screens/cinch.jpg" alt=""></div></div>
+        <div class="slot"><div class="device tablet"><img src="img/screens/english.jpg" alt=""></div></div>
+        <div class="progress" id="prog">
+          <button aria-label="המספרה של מיכאל"><img src="img/apps/michael.jpg" alt=""></button>
+          <button aria-label="Y·GYM"><img src="img/apps/gym.jpg" alt=""></button>
+          <button aria-label="WorkShift"><img src="img/apps/workshift.jpg" alt=""></button>
+          <button aria-label="סמסטר"><img src="img/apps/semester.jpg" alt=""></button>
+          <button aria-label="Cinch"><img src="img/apps/cinch.jpg" alt=""></button>
+          <button aria-label="English Buddy"><img src="img/apps/english.jpg" alt=""></button>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="sec" id="ideas" style="padding-top:20px">
+<!-- ===== IDEAS ===== -->
+<section class="sec" id="ideas">
   <div class="wrap">
-    <span class="eyebrow hand reveal">קצת השראה</span>
-    <h2 class="h2 reveal">רעיונות קטנים מהחיים, <span class="mark">שהופכים לאפליקציה.</span></h2>
-    <p class="sub reveal">לא צריך להיות סטארטאפ. מספיק שמשהו ביום-יום שלכם מעצבן מספיק.</p>
-    <div class="ideas">
-      <article class="idea reveal"><div class="pic"><img src="img/family.jpg" alt="איור של מקרר עם רשימת קניות" loading="lazy"></div><div class="body"><h3>רשימה משפחתית</h3><p>קניות, תזכורות ומי אוסף את הקטנה מהחוג.</p><span class="quote hand">"מי שכח לקנות חלב?" כבר לא שאלה.</span></div></article>
-      <article class="idea reveal"><div class="pic"><img src="img/trainer.jpg" alt="איור של מאמן כושר עם קטלבל" loading="lazy"></div><div class="body"><h3>מאמן כושר עצמאי</h3><p>תוכניות אימון ללקוחות, מעקב התקדמות ותשלומים.</p><span class="quote hand">נגמרו התוכניות בוואטסאפ שאף אחד לא מוצא.</span></div></article>
-      <article class="idea reveal"><div class="pic"><img src="img/building.jpg" alt="איור של בניין מגורים קטן" loading="lazy"></div><div class="body"><h3>ועד הבית</h3><p>מי שילם, מה התקלקל, ומתי מגיע הטכנאי של המעלית.</p><span class="quote hand">בלי 214 הודעות בקבוצה על המעלית.</span></div></article>
-      <article class="idea reveal"><div class="pic"><img src="img/recipes.jpg" alt="איור של ספר מתכונים וסיר" loading="lazy"></div><div class="body"><h3>המתכונים של סבתא</h3><p>כל מתכוני המשפחה במקום אחד, עם תמונות וסיפורים.</p><span class="quote hand">"בערך כוס קמח" סוף סוף במספרים.</span></div></article>
-      <article class="idea reveal"><div class="pic"><img src="img/chores.jpg" alt="איור של לוח מטלות לילדים עם כוכבים" loading="lazy"></div><div class="body"><h3>מטלות בית לילדים</h3><p>כל מטלה שווה נקודות, והנקודות שוות פרס.</p><span class="quote hand">פתאום כולם רוצים לשטוף כלים.</span></div></article>
-      <article class="idea reveal"><div class="pic"><img src="img/dog.jpg" alt="איור של כלב עם רצועה" loading="lazy"></div><div class="body"><h3>מי הוציא את הכלב?</h3><p>טיולים, אוכל, חיסונים ווטרינר. כל הבית מסונכרן.</p><span class="quote hand">הכלב לא יאכל פעמיים. (הוא מאוד רוצה.)</span></div></article>
-      <article class="idea reveal"><div class="pic"><img src="img/event.jpg" alt="איור של הזמנה לחתונה ושולחן" loading="lazy"></div><div class="body"><h3>אירוע משפחתי</h3><p>אישורי הגעה, סידורי הושבה ותזכורות לאורחים.</p><span class="quote hand">דוד משה לא ליד דודה רחל. מסודר.</span></div></article>
-      <article class="idea reveal"><div class="pic"><img src="img/soccer.jpg" alt="איור של כדורגל ולוח שנה" loading="lazy"></div><div class="body"><h3>כדורגל של שלישי</h3><p>מי מגיע, מי מביא כדור, ומי חייב כסף על המגרש.</p><span class="quote hand">סוף לתירוץ "לא ראיתי את ההודעה".</span></div></article>
+    <div class="head">
+      <span class="mono rv">WHAT YOU CAN BUILD</span>
+      <h2 class="h2 rv">לא צריך להיות סטארטאפ <span class="grad">כדי שתהיה לך אפליקציה.</span></h2>
+      <p class="sub rv">אם משהו חוזר על עצמו בעסק או בבית כל שבוע, כנראה שהוא שווה אפליקציה. כמה דוגמאות:</p>
     </div>
-    <div class="more-ideas reveal">
-      <span>📅 זימון תורים לקליניקה</span><span>🧾 ניהול הוצאות לזוג</span><span>🎓 שיעורים פרטיים</span><span>🛍️ חנות קטנה מהבית</span><span>🌱 תזכורת להשקות עציצים</span><span>🏋️ מועדון ריצה</span><span>💡 והרעיון שלכם</span>
+    <div class="bento">
+      <div class="tile w3 rv" style="--c:#A5B0FF"><div class="spot"></div>
+        <div class="mini"><i class="ok"><b></b>חלב, 2 קרטונים</i><i class="ok"><b></b>חלה לשבת</i><i><b></b>במבה (4, לא שואלים)</i></div>
+        <span class="ic"><svg class="i"><use href="#i-cart"/></svg></span>
+        <h3>רשימה משפחתית</h3><p>קניות, תזכורות ומי אוסף את הילדים מהחוג. כל הבית מסונכרן בזמן אמת.</p><span class="q">ונגמרה השאלה "מי גמר את החלב ולא כתב?"</span></div>
+      <div class="tile w3 rv" style="--c:#C8F25A"><div class="spot"></div>
+        <div class="mini"><i class="ok"><b></b>סקוואט 4×8</i><i class="ok"><b></b>לחיצת חזה 3×10</i><i><b></b>תשלום חודשי</i></div>
+        <span class="ic"><svg class="i"><use href="#i-dumbbell"/></svg></span>
+        <h3>מאמן כושר עצמאי</h3><p>תוכנית אימון לכל מתאמן, מעקב התקדמות ותשלומים, באפליקציה עם השם שלך.</p><span class="q">במקום PDF בוואטסאפ שאף אחד לא פותח.</span></div>
+      <div class="tile rv" style="--c:#D9B26A"><div class="spot"></div><span class="ic"><svg class="i"><use href="#i-cal"/></svg></span>
+        <h3>זימון תורים</h3><p>לקליניקה, לקוסמטיקאית או למורה פרטי. הלקוחות קובעים לבד, אתם עובדים בשקט.</p></div>
+      <div class="tile rv" style="--c:#8DE3CB"><div class="spot"></div><span class="ic"><svg class="i"><use href="#i-home"/></svg></span>
+        <h3>ועד בית</h3><p>מי שילם, מה התקלקל ומתי מגיע הטכנאי. בלי 200 הודעות בקבוצה.</p></div>
+      <div class="tile rv" style="--c:#FFB9A6"><div class="spot"></div><span class="ic"><svg class="i"><use href="#i-star"/></svg></span>
+        <h3>מטלות לילדים</h3><p>כל מטלה שווה נקודות, והנקודות שוות פרס. פתאום כולם רוצים לשטוף כלים.</p></div>
+      <div class="tile rv" style="--c:#8FB0FF"><div class="spot"></div><span class="ic"><svg class="i"><use href="#i-layers"/></svg></span>
+        <h3>מערכת פנימית</h3><p>מלאי, משימות, עובדים ודוחות. אפליקציה אחת במקום חמישה קבצי אקסל.</p></div>
+      <div class="tile rv" style="--c:#7FD9A6"><div class="spot"></div><span class="ic"><svg class="i"><use href="#i-store"/></svg></span>
+        <h3>חנות והזמנות</h3><p>קטלוג, הזמנה ותשלום, ללקוחות הקבועים של העסק שלכם.</p></div>
+      <div class="tile rv" style="--c:#B9A6FF"><div class="spot"></div><span class="ic"><svg class="i"><use href="#i-spark"/></svg></span>
+        <h3>הרעיון שלכם</h3><p>יש לכם רעיון שלא מופיע כאן? בדיוק בשביל זה יש שיחה ראשונה.</p></div>
     </div>
   </div>
 </section>
 
-<section class="work" id="work">
+<!-- ===== WHY ===== -->
+<section class="sec" style="padding-top:20px">
   <div class="wrap">
-    <span class="eyebrow hand reveal">עבודות שלנו</span>
-    <h2 class="h2 reveal">אפליקציות אמיתיות, <span class="mark" style="color:var(--cocoa)">שכבר עובדות.</span></h2>
-    <p class="sub reveal">כל אחת התחילה ממשפט אחד בשיחה. הנה כמה שבנינו לאחרונה.</p>
-    <div class="apps">
-      <article class="app reveal"><div class="top t-ma"><img src="img/apps/michael.jpg" alt="הלוגו של Michael Akav"><span class="chip c1">✂️ קביעת תור ב-3 צעדים</span><span class="chip c2">🔔 תזכורת אוטומטית</span></div>
-        <div class="body"><span class="for">מספרה</span><h3>המספרה של מיכאל</h3><p>הלקוחות קובעים תור בעצמם ומקבלים תזכורת, ומיכאל מנהל את כל היומן מהטלפון. בלי טלפונים באמצע תספורת.</p><div class="tags"><span>iOS</span><span>Android</span><span>זימון תורים</span><span>פאנל ניהול</span></div></div></article>
-      <article class="app reveal"><div class="top t-ws"><img src="img/apps/workshift.jpg" alt="האייקון של WorkShift"><span class="chip c1">📆 סידור חודשי בטלפון</span><span class="chip c2">🔁 החלפות משמרות</span></div>
-        <div class="body"><span class="for">סידור עבודה</span><h3>WorkShift</h3><p>הסדרן בונה את החודש בטלפון וכולם רואים אותו מיד. החלפות ואילוצים קורים באפליקציה, לא בקבוצת וואטסאפ.</p><div class="tags"><span>iOS</span><span>Android</span><span>עברית + English</span><span>התראות</span></div></div></article>
-      <article class="app reveal"><div class="top t-gy"><img src="img/apps/gym.jpg" alt="האייקון של Y·GYM"><span class="chip c1">🏋️ רישום סט בלחיצה</span><span class="chip c2">🤖 מאמן AI</span></div>
-        <div class="body"><span class="for">חדר כושר</span><h3>Y·GYM</h3><p>יומן אימונים חכם: זוכר מה הרמתם בפעם הקודמת, ממליץ מתי להעלות משקל וחוגג כל שיא חדש.</p><div class="tags"><span>iOS</span><span>ניתוח וידאו</span><span>גרפים</span><span>AI</span></div></div></article>
-      <article class="app reveal"><div class="top t-en"><img src="img/apps/english.jpg" alt="הדמות של English Buddy"><span class="chip c1">🗣️ דמות שמדברת</span><span class="chip c2">🎮 משחקים</span></div>
-        <div class="body"><span class="for">לימוד אנגלית לילדים</span><h3>English Buddy</h3><p>לימוד אנגלית לגילאי 4–6 עם חבר דובי שמדבר, מקשיב ומשחק. הילדים חושבים שהם משחקים, וההורים יודעים שהם לומדים.</p><div class="tags"><span>טאבלט</span><span>Web</span><span>זיהוי דיבור</span><span>AI</span></div></div></article>
-      <article class="app reveal"><div class="top t-se"><img src="img/apps/semester.jpg" alt="האייקון של סמסטר"><span class="chip c1">📚 כל הקורסים במקום אחד</span><span class="chip c2">⏰ מטלות ומבחנים</span></div>
-        <div class="body"><span class="for">סטודנטים</span><h3>סמסטר</h3><p>מערכת שעות, מטלות ומבחנים במקום אחד. מעלים צילום של המערכת והכול מסתדר לבד.</p><div class="tags"><span>iOS</span><span>iPad</span><span>סריקה חכמה</span></div></div></article>
-      <article class="app reveal"><div class="top t-ci"><img src="img/apps/cinch.jpg" alt="האייקון של Cinch"><span class="chip c1">💳 מוצא מנויים נסתרים</span><span class="chip c2">⚠️ התראה לפני חיוב</span></div>
-        <div class="body"><span class="for">כסף וחיסכון</span><h3>Cinch</h3><p>מוצא את כל המנויים שאתם משלמים עליהם ומזכיר לכם לפני כל חידוש. כבר זמין ב-Google Play.</p><div class="tags"><span>Android</span><span>iOS</span><span>תשלומים</span><span>AI</span></div></div></article>
+    <div class="head">
+      <span class="mono rv">WHY IT'S ACCESSIBLE NOW</span>
+      <h2 class="h2 rv">מה שפעם דרש צוות שלם, <span class="grad">היום דורש תהליך נכון.</span></h2>
+      <p class="sub rv">כלי פיתוח מבוססי AI קיצרו את זמן הפיתוח בצורה דרמטית. אנחנו משלבים אותם עם תהליך מסודר וניסיון בהעלאה לחנויות, והחיסכון עובר ישירות אליכם.</p>
+    </div>
+    <div class="why">
+      <div class="rv"><div class="big grad">×5</div><h3>מהיר יותר</h3><p>שבועות במקום חודשים. גרסה ראשונה לנסות בטלפון כבר בשבוע הראשון.</p></div>
+      <div class="rv"><div class="big grad">1</div><h3>איש קשר אחד</h3><p>מי שמאפיין הוא מי שבונה. בלי מנהלי פרויקטים ובלי טלפון שבור.</p></div>
+      <div class="rv"><div class="big grad">0</div><h3>הפתעות</h3><p>מחיר סגור מראש, לוח זמנים ברור, והקוד והחשבונות רשומים על שמכם.</p></div>
     </div>
   </div>
 </section>
 
-<section class="sec" id="how">
+<!-- ===== PROCESS ===== -->
+<section class="sec" id="process" style="padding-top:20px">
   <div class="wrap">
-    <span class="eyebrow hand reveal">איך זה עובד</span>
-    <h2 class="h2 reveal">שלושה צעדים, <span class="mark">ואפס מונחים טכניים.</span></h2>
-    <div class="steps">
-      <div class="step reveal"><div class="n">1</div><h3>מספרים לנו</h3><p>שיחה קצרה, בחינם. מסבירים מה מעצבן אתכם או מה הייתם רוצים שיקרה, ואנחנו מתרגמים את זה לאפליקציה.</p><span class="hand">"אני רוצה ש..."</span></div>
-      <div class="step reveal"><div class="n">2</div><h3>רואים ונוגעים</h3><p>תוך כמה ימים תקבלו גרסה ראשונה לנסות בטלפון. משנים, מוסיפים ומורידים עד שזה בדיוק מה שרציתם.</p><span class="hand">"וואו, זה כבר עובד?"</span></div>
-      <div class="step reveal"><div class="n">3</div><h3>משתמשים</h3><p>אנחנו מעלים לחנויות, מטפלים בשרתים ונשארים זמינים לשאלות ולעדכונים. אתם רק נהנים.</p><span class="hand">"איך חייתי בלי זה?"</span></div>
+    <div class="head">
+      <span class="mono rv">PROCESS</span>
+      <h2 class="h2 rv">מרעיון לחנות, <span class="grad">בארבעה שלבים.</span></h2>
+    </div>
+    <div class="steps" id="steps">
+      <div class="track"><i id="trackFill"></i></div>
+      <div class="step rv"><div class="n">01</div><h3>שיחת אפיון</h3><p>שיחה קצרה בחינם. מבינים את הצורך ומתרגמים אותו לרשימת מסכים ופיצ'רים, עם מחיר ולוח זמנים.</p><span class="mono w">DAY 1</span></div>
+      <div class="step rv"><div class="n">02</div><h3>אב-טיפוס</h3><p>גרסה ראשונה שאפשר לגעת בה בטלפון. משנים ומדייקים לפני שממשיכים.</p><span class="mono w">WEEK 1</span></div>
+      <div class="step rv"><div class="n">03</div><h3>פיתוח</h3><p>שרתים, התחברות, תשלומים והתראות. גרסה חדשה לבדיקה בכל שבוע.</p><span class="mono w">WEEK 2–5</span></div>
+      <div class="step rv"><div class="n">04</div><h3>השקה וליווי</h3><p>הגשה ואישור ב-App Store וב-Google Play, ואחר כך תחזוקה ועדכונים.</p><span class="mono w">LAUNCH</span></div>
     </div>
   </div>
 </section>
 
+<!-- ===== FAQ ===== -->
 <section class="sec" id="faq" style="padding-top:20px">
   <div class="wrap faq-grid">
-    <div>
-      <span class="eyebrow hand reveal">שאלות שכולם שואלים</span>
-      <h2 class="h2 reveal">רגע, <span class="mark">אבל...</span></h2>
-      <p class="sub reveal">לא מצאתם תשובה? שלחו לנו וואטסאפ. אנחנו עונים מהר, ובעברית פשוטה.</p>
+    <div class="head">
+      <span class="mono rv">FAQ</span>
+      <h2 class="h2 rv">שאלות נפוצות</h2>
+      <p class="sub rv">לא מצאתם תשובה? כתבו לנו בוואטסאפ, נענה מהר.</p>
     </div>
     <div class="faq">
-      <details class="reveal"><summary>אני לא מבין כלום בטכנולוגיה. זה בעיה?</summary><p>ממש לא, בשביל זה אנחנו פה. אתם מספרים מה אתם צריכים, ואנחנו מטפלים בשרתים, בחנויות ובכל השאר. תקבלו אפליקציה שעובדת והסבר פשוט איך משתמשים בה.</p></details>
-      <details class="reveal"><summary>זה באמת נגיש? מה הקאץ'?</summary><p>אין קאץ'. כלי הפיתוח החדשים מבוססי AI חוסכים המון שעות עבודה, ואנחנו מגלגלים את החיסכון הלאה. המחיר נקבע מראש לפי מה שהאפליקציה צריכה לעשות, ונסגר לפני שמתחילים.</p></details>
-      <details class="reveal"><summary>הרעיון שלי קטן מדי בשביל אפליקציה?</summary><p>כנראה שלא. חלק מהאפליקציות הכי שימושיות עושות דבר אחד בלבד. אם משהו חוזר על עצמו אצלכם כל שבוע, יש מצב שהוא שווה אפליקציה.</p></details>
-      <details class="reveal"><summary>כמה זמן זה לוקח?</summary><p>אפליקציה פשוטה יכולה להיות מוכנה תוך שבוע-שבועיים. אפליקציה עם יותר מסכים ומשתמשים לוקחת כמה שבועות. בשיחה הראשונה נגיד לכם בדיוק.</p></details>
-      <details class="reveal"><summary>האפליקציה שייכת לי?</summary><p>כן, במלואה. הקוד והחשבונות בחנויות רשומים על שמכם, ואתם חופשיים לעשות איתם מה שתרצו.</p></details>
-      <details class="reveal"><summary>ומה קורה אחרי שהאפליקציה עולה?</summary><p>אנחנו נשארים בסביבה: עדכונים, תיקונים ושיפורים כשצריך. לא נעלמים לכם אחרי ההשקה.</p></details>
+      <details class="rv"><summary>למה המחיר נגיש יותר מבית תוכנה?<span class="pm"><svg class="i"><use href="#i-plus"/></svg></span></summary><p>אנחנו עובדים עם כלי פיתוח מבוססי AI ובתהליך רזה, בלי שכבות ניהול. מה שלוקח לצוות גדול חודשים לוקח לנו שבועות, והחיסכון עובר אליכם. המחיר נקבע מראש לפי היקף האפליקציה.</p></details>
+      <details class="rv"><summary>כמה זמן לוקח לבנות אפליקציה?<span class="pm"><svg class="i"><use href="#i-plus"/></svg></span></summary><p>אפליקציה ממוקדת מוכנה בדרך כלל תוך שבועיים עד שישה שבועות. בשיחה הראשונה תקבלו לוח זמנים מדויק.</p></details>
+      <details class="rv"><summary>אני צריך להבין בטכנולוגיה?<span class="pm"><svg class="i"><use href="#i-plus"/></svg></span></summary><p>לא. אנחנו מטפלים בשרתים, באבטחה, בחשבונות המפתחים ובהגשה לחנויות, ומסבירים הכול בשפה פשוטה.</p></details>
+      <details class="rv"><summary>האפליקציה שייכת לי?<span class="pm"><svg class="i"><use href="#i-plus"/></svg></span></summary><p>כן, במלואה. הקוד, החשבונות ב-App Store וב-Google Play והנתונים רשומים על שמכם.</p></details>
+      <details class="rv"><summary>מה קורה אחרי ההשקה?<span class="pm"><svg class="i"><use href="#i-plus"/></svg></span></summary><p>אפשר להמשיך איתנו לתחזוקה: עדכונים, תיקונים, תאימות לגרסאות חדשות של iOS ואנדרואיד ופיצ'רים חדשים.</p></details>
     </div>
   </div>
 </section>
 
-<section class="contact" id="contact">
+<!-- ===== CONTACT ===== -->
+<section id="contact">
   <div class="wrap">
-    <div class="card reveal">
+    <div class="cta rv">
+      <div class="aurora"></div>
       <div>
-        <h2>נו, מה הרעיון?</h2>
-        <p class="sub">כתבו לנו משפט או שניים. נחזור אליכם עם רעיונות, זמנים והצעה ברורה. השיחה הראשונה עלינו.</p>
-        <span class="hand">אין רעיון טיפשי. (חוץ מאפליקציה לספירת במבות. בעצם... גם זה.)</span>
+        <span class="mono" style="color:var(--acc)">LET'S BUILD</span>
+        <h2 style="margin-top:16px">יש לכם רעיון?<br><span class="grad">בואו נהפוך אותו לאפליקציה.</span></h2>
+        <p class="sub">ספרו לנו בכמה משפטים. נחזור אליכם תוך 24 שעות עם כיוון, לוח זמנים והצעה ברורה.</p>
       </div>
       <form id="lead">
-        <label for="f-name">איך קוראים לך?</label>
-        <input id="f-name" name="name" required autocomplete="name">
-        <label for="f-type">זה בשביל...</label>
-        <select id="f-type" name="type" required>
-          <option value="">בחרו</option>
-          <option>המשפחה / שימוש אישי</option><option>העסק שלי</option><option>רעיון לסטארטאפ</option><option>עוד לא בטוח</option>
+        <div class="f-row">
+          <input name="name" placeholder="שם מלא" required autocomplete="name" aria-label="שם מלא">
+          <input name="phone" type="tel" placeholder="טלפון" required autocomplete="tel" aria-label="טלפון">
+        </div>
+        <select name="type" required aria-label="סוג הפרויקט">
+          <option value="">סוג הפרויקט</option>
+          <option>אפליקציה לעסק</option><option>אפליקציה אישית או משפחתית</option><option>סטארטאפ / MVP</option><option>מערכת פנימית</option><option>עוד לא בטוח</option>
         </select>
-        <label for="f-idea">מה האפליקציה אמורה לעשות?</label>
-        <textarea id="f-idea" name="idea" placeholder="למשל: שכל המשפחה תראה את רשימת הקניות ותקבל תזכורת..."></textarea>
-        <button class="btn btn-main" type="submit">שלחו בוואטסאפ ←</button>
-        <p class="small">הפרטים נשלחים אלינו בוואטסאפ, ורק כדי לחזור אליכם.</p>
+        <textarea name="idea" placeholder="מה האפליקציה אמורה לעשות?" aria-label="תיאור הרעיון"></textarea>
+        <button class="btn btn-main" type="submit">שליחה בוואטסאפ <svg class="i"><use href="#i-arrow"/></svg></button>
+        <p class="small">הפרטים נשלחים אלינו בוואטסאפ ומשמשים רק כדי לחזור אליכם.</p>
       </form>
     </div>
   </div>
 </section>
 
-<footer><div class="wrap"><a href="#top" class="logo" style="font-size:20px"><i style="width:30px;height:30px;font-size:16px">A</i>Appi</a><div>© <span id="y"></span> Appi · אפליקציות במחיר נגיש</div></div></footer>
+<footer><div class="wrap"><span class="logo" style="font-size:16px"><svg viewBox="0 0 32 32" style="width:22px;height:22px" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="9" fill="url(#lg)"/><path d="M10 22 16 9l6 13M12.5 17h7" stroke="#14161F" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Appi</span><span>© <span id="y"></span> Appi · פיתוח אפליקציות</span></div></footer>
 
-<a class="wa" id="waBtn" href="#" aria-label="דברו איתנו בוואטסאפ"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.900 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 4.9L2 22l5.3-1.4c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg></a>
+<a class="wa" id="waBtn" href="#" aria-label="דברו איתנו בוואטסאפ"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 4.9L2 22l5.3-1.4c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg></a>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
 <script>
 // ===== הגדרות: לשנות לפני העלאה =====
 const WHATSAPP_NUMBER = '972500000000'; // מספר בפורמט בינלאומי, בלי + ובלי 0 בהתחלה
 
 document.getElementById('y').textContent = new Date().getFullYear();
 const wa = t => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(t)}`;
-document.getElementById('waBtn').href = wa('היי! ראיתי את האתר של Appi ויש לי רעיון לאפליקציה');
+document.getElementById('waBtn').href = wa('היי, הגעתי מהאתר של Appi ויש לי רעיון לאפליקציה');
 document.getElementById('lead').addEventListener('submit', e => {
   e.preventDefault();
   const f = new FormData(e.target);
-  window.open(wa(`היי, אני ${f.get('name')} 👋\nזה בשביל: ${f.get('type')}\nהרעיון: ${f.get('idea') || '-'}`), '_blank');
+  window.open(wa(`היי, אני ${f.get('name')} (${f.get('phone')})\nסוג הפרויקט: ${f.get('type')}\nהרעיון: ${f.get('idea') || '-'}`), '_blank');
   if (window.gtag) gtag('event', 'generate_lead');
 });
 
-const nav = document.getElementById('nav');
-addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 20), {passive:true});
+// spotlight on tiles
+document.querySelectorAll('.tile').forEach(t => t.addEventListener('pointermove', e => {
+  const r = t.getBoundingClientRect();
+  t.style.setProperty('--mx', (e.clientX - r.left) + 'px'); t.style.setProperty('--my', (e.clientY - r.top) + 'px');
+}));
 
-// shopping list: items get checked one by one, then the list resets
-const items = [...document.querySelectorAll('.item')];
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-if (reduce) items.slice(0, 2).forEach(i => i.classList.add('done'));
-else { let k = 0; setInterval(() => { if (k < items.length) items[k++].classList.add('done'); else { items.forEach(i => i.classList.remove('done')); k = 0; } }, 1300); }
+const fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
+const isMobile = () => innerWidth <= 900;
 
-// highlighter marks when they enter the screen
-const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { setTimeout(() => e.target.classList.add('on'), 350); io.unobserve(e.target); } }), {threshold:.6});
-document.querySelectorAll('.mark').forEach(m => io.observe(m));
+// ===== showcase: active chapter drives the sticky stage =====
+const chapters = [...document.querySelectorAll('.chapter')];
+const slots = [...document.querySelectorAll('.slot')];
+const dots = [...document.querySelectorAll('#prog button')];
+const stage = document.getElementById('stage');
+let active = -1;
+function setActive(i) {
+  if (i === active) return;
+  const prev = active; active = i;
+  chapters.forEach((c, k) => c.classList.toggle('on', k === i));
+  dots.forEach((d, k) => d.classList.toggle('on', k === i));
+  stage.style.setProperty('--sc', chapters[i].dataset.c);
+  if (!window.gsap || reduce) { slots.forEach((s, k) => s.style.opacity = k === i ? 1 : 0); return; }
+  const dir = i > prev ? 1 : -1;
+  slots.forEach((s, k) => {
+    const front = s.querySelector('.device:not(.back)'), back = s.querySelector('.device.back');
+    if (k === i) {
+      gsap.set(s, {opacity: 1, zIndex: 2});
+      gsap.fromTo(front, {y: 140 * dir, rotateX: 18 * dir, rotateY: -14, scale: .86, opacity: 0, filter: 'blur(8px)'},
+        {y: 0, rotateX: 0, rotateY: 0, scale: 1, opacity: 1, filter: 'blur(0px)', duration: 1, ease: 'expo.out', overwrite: true});
+      if (back) gsap.fromTo(back, {x: -60, y: 120 * dir, rotate: -2, opacity: 0},
+        {x: -150, y: 40, rotate: -8, opacity: .9, duration: 1.2, delay: .08, ease: 'expo.out', overwrite: true});
+    } else if (k === prev) {
+      gsap.set(s, {zIndex: 1});
+      gsap.to(front, {y: -120 * dir, scale: .9, opacity: 0, filter: 'blur(8px)', duration: .6, ease: 'power3.in', overwrite: true});
+      if (back) gsap.to(back, {y: -80 * dir, opacity: 0, duration: .5, ease: 'power3.in', overwrite: true});
+    } else {
+      gsap.set(s, {zIndex: 0});
+    }
+  });
+}
+slots.forEach((s, k) => { if (k) s.style.opacity = 0; });
+dots.forEach((d, k) => d.addEventListener('click', () => {
+  const y = chapters[k].getBoundingClientRect().top + scrollY - innerHeight * .2;
+  window.lenis ? lenis.scrollTo(y) : scrollTo({top: y, behavior: 'smooth'});
+}));
+setActive(0);
 
 if (!window.gsap || reduce) {
-  document.querySelectorAll('.reveal').forEach(el => { el.style.opacity = 1; el.style.transform = 'none'; });
-  document.querySelectorAll('.mark').forEach(m => m.classList.add('on'));
+  document.querySelectorAll('.rv').forEach(el => { el.style.opacity = 1; el.style.transform = 'none'; });
+  document.querySelectorAll('.count').forEach(el => el.textContent = el.dataset.to);
+  chapters.forEach(c => c.classList.add('on'));
+  const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && setActive(chapters.indexOf(e.target))), {rootMargin: '-45% 0px -45% 0px'});
+  chapters.forEach(c => io.observe(c));
 } else {
   gsap.registerPlugin(ScrollTrigger);
+
+  // smooth scroll
+  if (window.Lenis && fine) {
+    window.lenis = new Lenis({lerp: .1, wheelMultiplier: 1});
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add(t => lenis.raf(t * 1000)); gsap.ticker.lagSmoothing(0);
+    document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
+      const t = document.querySelector(a.getAttribute('href')); if (!t) return; e.preventDefault(); lenis.scrollTo(t, {offset: -20});
+    }));
+  }
+
+  // hero intro
+  const fanPos = isMobile()
+    ? [{x:0,y:0,r:0,z:0},{x:-120,y:50,r:-10,z:-120},{x:120,y:50,r:10,z:-120}]
+    : [{x:0,y:0,r:0,z:0},{x:-250,y:50,r:-9,z:-140},{x:250,y:50,r:9,z:-140},{x:-470,y:120,r:-16,z:-300},{x:470,y:120,r:16,z:-300}];
+  const devs = ['.d1','.d2','.d3','.d4','.d5'];
   const tl = gsap.timeline({defaults:{ease:'expo.out'}});
-  tl.from('.hero h1 .w', {y:60, opacity:0, rotate:-4, duration:1, stagger:.09})
-    .from('.hero-in', {y:24, opacity:0, duration:.9, stagger:.08}, '-=.7')
-    .from('.stage .art', {scale:.85, opacity:0, duration:1.4}, '-=1')
-    .from('#phone', {y:120, rotate:6, opacity:0, duration:1.3, ease:'back.out(1.3)'}, '-=1.2')
-    .from('.note, .scribble', {scale:.5, opacity:0, duration:.8, stagger:.15, ease:'back.out(2.2)'}, '-=.7');
+  tl.from('.hero h1 .ln>span', {yPercent: 110, duration: 1.2, stagger: .12})
+    .from('.h-in', {y: 24, opacity: 0, duration: 1, stagger: .08}, '-=.9');
+  devs.forEach((d, k) => {
+    const p = fanPos[k]; if (!p) return;
+    gsap.set(d, {x: 0, y: 260, rotate: 0, z: 0, opacity: 0});
+    tl.to(d, {x: p.x, y: p.y, rotate: p.r, z: p.z, opacity: 1, duration: 1.6}, 0.55 + k * .07);
+  });
+  // parallax: phones spread further as you scroll past
+  gsap.to('#fan', {yPercent: -10, ease: 'none', scrollTrigger: {trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true}});
+  devs.forEach((d, k) => { const p = fanPos[k]; if (!p || !k) return;
+    gsap.to(d, {x: p.x * 1.25, rotate: p.r * 1.5, ease: 'none', immediateRender: false, scrollTrigger: {trigger: '.hero', start: '30% top', end: 'bottom top', scrub: true}}); });
+  if (fine) {
+    const fan = document.getElementById('fan');
+    const rx = gsap.quickTo(fan, 'rotateX', {duration: 1, ease: 'power3'}), ry = gsap.quickTo(fan, 'rotateY', {duration: 1, ease: 'power3'});
+    document.querySelector('.hero').addEventListener('pointermove', e => { rx((.5 - e.clientY / innerHeight) * 6); ry((e.clientX / innerWidth - .5) * 10); });
+  }
 
-  gsap.utils.toArray('.note').forEach((n, i) => gsap.to(n, {y: i % 2 ? 10 : -10, duration: 2.4 + i * .5, repeat: -1, yoyo: true, ease: 'sine.inOut', delay: 2}));
-  gsap.to('#phone', {y: -12, duration: 3, repeat: -1, yoyo: true, ease: 'sine.inOut', delay: 2});
-  gsap.to('.stage .art', {yPercent: 8, ease: 'none', scrollTrigger: {trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true}});
+  // reveals
+  ScrollTrigger.batch('.rv', {start: 'top 90%', once: true, onEnter: b => gsap.to(b, {opacity: 1, y: 0, duration: 1, stagger: .07, ease: 'expo.out'})});
 
-  ScrollTrigger.batch('.reveal', {start: 'top 90%', once: true,
-    onEnter: b => gsap.to(b, {opacity: 1, y: 0, duration: .9, stagger: .08, ease: 'power3.out'})});
+  // counters
+  document.querySelectorAll('.count').forEach(el => { const o = {v: 0};
+    gsap.to(o, {v: +el.dataset.to, duration: 1.8, ease: 'power2.out', scrollTrigger: {trigger: el, start: 'top 92%', once: true}, onUpdate: () => el.textContent = Math.round(o.v)}); });
 
-  // cards float gently into place with a little tilt
-  gsap.utils.toArray('.app .chip').forEach((c, i) => gsap.to(c, {y: i % 2 ? 6 : -6, duration: 2 + (i % 3) * .4, repeat: -1, yoyo: true, ease: 'sine.inOut'}));
+  // showcase chapters
+  chapters.forEach((c, k) => ScrollTrigger.create({trigger: c, start: 'top 55%', end: 'bottom 55%', onToggle: s => s.isActive && setActive(k)}));
+  // subtle float of the active device
+  gsap.to('.stage .slot', {y: -10, duration: 3, repeat: -1, yoyo: true, ease: 'sine.inOut'});
+  gsap.to('.stage .ring.r2', {rotate: 360, duration: 60, repeat: -1, ease: 'none'});
+  gsap.to('.stage .ring:not(.r2)', {rotate: -360, duration: 40, repeat: -1, ease: 'none'});
+
+  // process line
+  gsap.to('#trackFill', {scaleX: 1, ease: 'none', scrollTrigger: {trigger: '#steps', start: 'top 75%', end: 'bottom 60%', scrub: true}});
 }
 </script>
 </body>
