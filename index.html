@@ -278,6 +278,72 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
 .wa:hover{transform:translateY(-3px)}
 .wa svg{width:28px;height:28px;fill:#fff}
 
+/* ===== mobile scene: one 3D phone, scroll-driven (built in JS from the chapters) ===== */
+.mx{display:none}
+.m-live .mx{display:block;position:relative;height:calc(100lvh + var(--len)*1svh);margin-top:10px}
+.m-live #work .show{display:none}
+.mx-pin{position:sticky;top:0;height:100lvh;overflow:hidden;background-color:var(--bg)}
+@property --sc{syntax:'<color>';inherits:true;initial-value:#A5B0FF}
+.mx-in{position:relative;height:100svh;--sv:60svh;transition:--sc .7s linear}
+.mx-glow{position:absolute;inset:0 0 auto;height:80svh;background-image:radial-gradient(closest-side at 50% 46%,var(--sc),transparent);opacity:.34} /* a gradient, not a flat colour: Safari tints its status bar from flat colours at the top edge */
+.mx-bars{position:absolute;top:88px;inset-inline:22px;display:flex;gap:5px;z-index:5}
+.mx-bars i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.14);overflow:hidden}
+.mx-bars i b{display:block;height:100%;border-radius:3px;background:var(--sc);transform:scaleX(0);transform-origin:right}
+.mx-ghost{position:absolute;top:27svh;left:50%;font-family:Rubik;font-weight:600;font-size:27vw;line-height:1;white-space:nowrap;letter-spacing:-.03em;color:var(--c);opacity:0;will-change:transform}
+.mx-stage{position:absolute;top:108px;inset-inline:0;height:var(--ph);--ph:calc(var(--sv) - 40px);--pw:calc(var(--ph)*.475);perspective:1000px;transform-origin:50% 100%}
+.mx-stage .device{top:50%;left:50%;box-shadow:0 0 0 1px rgba(255,255,255,.1) inset,0 24px 40px -18px rgba(0,0,0,.7)}
+.mx-side{width:calc(var(--pw)*.84);padding:5px;border-radius:calc(var(--pw)*.15);z-index:1;opacity:0;will-change:transform}
+.mx-side img,.mx-side.device::after{border-radius:calc(var(--pw)*.125)}
+.mx-side.device::after{inset:5px;background:rgba(10,11,18,.26)}
+.mx-obj{position:absolute;top:50%;left:50%;z-index:2;transform-style:preserve-3d;-webkit-transform-style:preserve-3d;will-change:transform}
+.mx-obj>*{position:absolute;inset:0;border-radius:var(--rad)}
+.mx-obj .edge{background:#3B4158}
+.mx-obj .edge.rim{background:#6A7190}
+.mx-obj .face{-webkit-backface-visibility:hidden;backface-visibility:hidden;background:linear-gradient(160deg,#2B2F40,#0D0E14);overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.16) inset}
+.mx-obj .face img.scr{position:absolute;inset:6px;width:calc(100% - 12px);height:calc(100% - 12px);object-fit:cover;border-radius:calc(var(--rad) - 6px);opacity:0}
+.mx-obj .face img.scr.on{opacity:1}
+.mx-obj .shine{position:absolute;inset:-20%;background:linear-gradient(115deg,transparent 42%,rgba(255,255,255,.28) 50%,transparent 58%);will-change:transform}
+.mx-obj .back{background:linear-gradient(150deg,#2C3146,#171A26);display:grid;place-items:center}
+.mx-obj .back img{width:44%}
+.mx-obj .back::before{content:"";position:absolute;top:4%;left:7%;width:34%;aspect-ratio:1;border-radius:28%;background:radial-gradient(circle at 32% 32%,#0A0B11 0 17%,transparent 18%),radial-gradient(circle at 32% 70%,#0A0B11 0 17%,transparent 18%),radial-gradient(circle at 70% 51%,#0A0B11 0 17%,transparent 18%),rgba(255,255,255,.09)}
+.mx-phone{width:var(--pw);height:var(--ph);--rad:calc(var(--pw)*.165)}
+.mx-watch{--ww:min(52vw,calc(var(--ph)*.6));width:var(--ww);height:calc(var(--ww)*1.18);--rad:calc(var(--ww)*.27);opacity:0}
+.mx-watch .face img.scr{inset:10px;width:calc(100% - 20px);height:calc(100% - 20px);border-radius:calc(var(--rad) - 10px)}
+.mx-watch .back::before{display:none}
+.mx-caps{position:absolute;top:calc(var(--sv) + 88px);bottom:0;inset-inline:22px;z-index:4}
+.mx-cap{position:absolute;inset:0;opacity:0;transform:translateY(22px);transition:opacity .28s,transform .5s var(--ease);pointer-events:none}
+.mx-cap.on{opacity:1;transform:none;transition-delay:.08s}
+.mx-cap .hd{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.mx-cap .hd img{width:46px;height:46px;border-radius:13px;box-shadow:0 0 0 1px var(--line2)}
+.mx-cap .kind{display:block;font-size:13px;line-height:1.3;color:var(--c);font-weight:500}
+.mx-cap h3{font-size:26px;line-height:1.15}
+.mx-cap .bd{display:grid}
+.mx-cap .bd>*{grid-area:1/1;transition:opacity .35s,transform .5s var(--ease)}
+.mx-cap p{font-size:15.5px;line-height:1.5;color:#B4B9CB}
+.mx-cap ul{list-style:none;display:grid;gap:7px;align-content:start}
+.mx-cap li{display:flex;gap:10px;align-items:center;font-size:15px;opacity:0;transform:translateX(26px);transition:opacity .35s,transform .5s var(--ease)}
+.mx-cap .dot{width:27px;height:27px;border-radius:8px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 16%,transparent);color:var(--c);flex:none}
+.mx-cap .dot svg.i{width:15px;height:15px}
+.mx-cap.more p{opacity:0;transform:translateY(-12px)}
+.mx-cap.more li{opacity:1;transform:none}
+.mx-cap.more li:nth-child(2){transition-delay:.07s}.mx-cap.more li:nth-child(3){transition-delay:.14s}
+@media (max-height:640px){.mx-in{--sv:54svh}.mx-cap h3{font-size:23px}.mx-cap .hd{margin-bottom:7px}.mx-cap .hd img{width:40px;height:40px}.mx-cap p{font-size:14.5px}.mx-cap li{font-size:13.5px;line-height:1.35}.mx-cap ul{gap:5px}.mx-cap .dot{width:24px;height:24px}}
+.wa{transition:transform .35s var(--ease),opacity .3s}
+.wa.away{opacity:0;transform:translateY(30px);pointer-events:none}
+
+/* mobile: hero phones open with the scroll, idea cards stack, process line fills */
+@media (max-width:620px){
+  .m-live .bento{display:flex;flex-direction:column;gap:18px;margin-top:40px}
+  .m-live .tile{position:sticky;top:calc(92px + var(--i)*9px);min-height:270px;transform-origin:50% 0;opacity:1;transition:none;box-shadow:0 -14px 30px -16px rgba(0,0,0,.6);background:linear-gradient(160deg,color-mix(in srgb,var(--c) 13%,var(--panel)),var(--panel) 60%);border-color:color-mix(in srgb,var(--c) 24%,transparent)}
+  .m-live .tile .mini{display:flex}
+  .m-live .steps{gap:0;margin-top:44px;padding-inline-start:0}
+  .m-live .steps .track{display:block;top:22px;bottom:90px;inset-inline:21px auto;width:2px;height:auto;z-index:0}
+  .m-live .steps .track i{transform:scaleY(0);transform-origin:top;background:linear-gradient(180deg,#A5B0FF,#C7B8FF 45%,#8DE3CB)}
+  .m-live .step{padding-inline-start:66px;padding-bottom:44px}
+  .m-live .step .n{position:absolute;top:0;inset-inline-start:0;margin:0;transition:background .4s,color .4s,box-shadow .4s,transform .5s var(--ease)}
+  .m-live .step.lit .n{background:var(--acc);color:#12131A;box-shadow:0 0 26px -2px rgba(165,176,255,.7);transform:scale(1.08)}
+}
+
 .js .rv{opacity:0;transform:translateY(36px)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
 </style>
@@ -662,6 +728,7 @@ document.querySelectorAll('.tile').forEach(t => t.addEventListener('pointermove'
   t.style.setProperty('--mx', (e.clientX - r.left) + 'px'); t.style.setProperty('--my', (e.clientY - r.top) + 'px');
 }));
 
+document.querySelectorAll('.tile').forEach((t, i) => t.style.setProperty('--i', i));
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
 const isMobile = () => innerWidth <= 900;
@@ -719,6 +786,101 @@ if (!window.gsap || reduce) {
   chapters.forEach(c => io.observe(c));
 } else {
   gsap.registerPlugin(ScrollTrigger);
+  ScrollTrigger.config({ignoreMobileResize: true});
+
+  // ===== mobile scene =====
+  // One phone that spins in 3D as you scroll. The screen is swapped while its back is facing us.
+  const live = matchMedia('(max-width:900px) and (orientation:portrait) and (min-height:480px)').matches;
+  if (live) {
+    document.documentElement.classList.add('m-live');
+    const w0 = innerWidth; // rebuild when the phone is rotated (the keyboard only changes the height)
+    addEventListener('resize', () => { if (Math.abs(innerWidth - w0) > 100) location.reload(); });
+    const HOLD = 1, FLIP = .7, STEP = HOLD + FLIP, N = chapters.length, LAST = N - 1; // the last app is the watch
+    const TOTAL = N * HOLD + LAST * FLIP, UNIT = 56; // svh of scroll per timeline unit
+    const el = (cls, parent, html = '') => { const d = document.createElement('div'); d.className = cls; d.innerHTML = html; parent.append(d); return d; };
+    const scene = el('mx', document.getElementById('work'));
+    scene.style.setProperty('--len', TOTAL * UNIT);
+    const box = el('mx-in', el('mx-pin', scene));
+    const glow = el('mx-glow', box);
+    const apps = chapters.map(c => ({c: c.dataset.c, name: c.querySelector('h3').textContent, src: k => c.querySelector('.m-shot .' + k + ' img').getAttribute('src'), node: c}));
+    const ghosts = apps.map(a => { const g = el('mx-ghost', box); g.textContent = a.name; g.ariaHidden = 'true'; g.style.setProperty('--c', a.c); return g; });
+    const bars = apps.map((a, i, _, w = box.querySelector('.mx-bars') || el('mx-bars', box)) => { const b = document.createElement('i'); b.innerHTML = '<b></b>'; w.append(b); return b.firstChild; });
+    const st = el('mx-stage', box);
+    const sides = apps.map((a, i) => ['l', 'r'].map(k => el('device mx-side' + (i === LAST ? ' watch' : ''), st, `<img src="${a.src(k)}" alt="">`)));
+    const solid = (cls, list, depth) => {
+      const o = el('mx-obj ' + cls, st);
+      for (let z = -depth / 2 + 1; z < depth / 2; z += 1.5) el('edge' + (Math.abs(z) < 1.5 ? ' rim' : ''), o).style.transform = `translateZ(${z}px)`;
+      el('face back', o, '<img src="img/brand/posibl-mark.svg" alt="">').style.transform = `rotateY(180deg) translateZ(${depth / 2}px)`;
+      const f = el('face front', o, list.map(a => `<img class="scr" src="${a.src('c')}" alt="${a.name}">`).join('') + '<div class="shine"></div>');
+      f.style.transform = `translateZ(${depth / 2}px)`;
+      return o;
+    };
+    const phone = solid('mx-phone', apps.slice(0, LAST), 13), watch = solid('mx-watch', apps.slice(LAST), 18);
+    const scr = [...phone.querySelectorAll('.scr')]; watch.querySelector('.scr').classList.add('on');
+    const capsBox = el('mx-caps', box);
+    const caps = apps.map(a => { const q = s => a.node.querySelector(s), d = el('mx-cap', capsBox,
+      `<div class="hd"><img src="${q('.top img').getAttribute('src')}" alt=""><div><span class="kind">${q('.kind').textContent}</span><h3>${a.name}</h3></div></div><div class="bd"><p>${q('p').textContent}</p><ul>${q('ul').innerHTML}</ul></div>`);
+      d.style.setProperty('--c', a.c); return d; });
+
+    gsap.set([phone, watch, ...sides.flat()], {xPercent: -50, yPercent: -50});
+    gsap.set(watch, {scale: .3, rotateY: 180});
+    const waBtn = document.getElementById('waBtn');
+    let cur = -1;
+    const show = t => {
+      const k = Math.max(0, Math.min(LAST, Math.floor((t + FLIP / 2) / STEP)));
+      if (k !== cur) {
+        cur = k; box.style.setProperty('--sc', apps[k].c);
+        caps.forEach((c, i) => c.classList.toggle('on', i === k));
+        if (k < LAST) scr.forEach((s, i) => s.classList.toggle('on', i === k));
+      }
+      caps[k].classList.toggle('more', (t - k * STEP) / HOLD > .52);
+    };
+    const m = gsap.timeline({defaults: {ease: 'none'}, onUpdate: () => show(m.time()),
+      scrollTrigger: {trigger: scene, start: 'top top', end: 'bottom bottom', scrub: .5, onToggle: s => waBtn.classList.toggle('away', s.isActive)}});
+    apps.forEach((a, i) => {
+      const t0 = i * STEP, end = t0 + HOLD, w = i === LAST, [l, r] = sides[i], obj = w ? watch : phone;
+      const X = w ? 62 : 66;
+      // side screens open from behind the device, then tuck back before the spin
+      [[l, -1], [r, 1]].forEach(([s, d]) => {
+        m.fromTo(s, {x: 0, y: 0, rotate: 0, rotateY: 0, scale: .8, opacity: 0}, {x: () => d * phone.offsetWidth * X / 100, y: 12, rotate: d * 7, rotateY: -d * 24, scale: 1, opacity: 1, duration: .3, ease: 'power2.out', immediateRender: false}, i ? t0 : 0.02);
+        m.to(s, {x: () => d * phone.offsetWidth * (X + 7) / 100, rotate: d * 9, duration: HOLD - .5}, t0 + .32);
+        if (!w) m.to(s, {x: 0, y: 0, rotate: 0, rotateY: 0, scale: .8, opacity: 0, duration: .2, ease: 'power2.in'}, end - .18);
+      });
+      m.fromTo(obj.querySelector('.shine'), {xPercent: -70}, {xPercent: 70, duration: HOLD * .8, immediateRender: i === 0 || w}, t0);
+      m.fromTo(ghosts[i], {xPercent: -50, x: '-34vw'}, {x: '34vw', duration: HOLD + FLIP}, t0 - FLIP / 2);
+      m.fromTo(ghosts[i], {opacity: i ? 0 : .16}, {opacity: .16, duration: FLIP / 2}, Math.max(0, t0 - FLIP / 2));
+      if (!w) m.to(ghosts[i], {opacity: 0, duration: FLIP / 2}, end);
+      m.fromTo(bars[i], {scaleX: 0}, {scaleX: 1, duration: HOLD}, t0);
+      if (w) return;
+      const h = FLIP / 2;
+      if (i < LAST - 1) {
+        m.to(phone, {rotateY: -360 * (i + 1), duration: FLIP, ease: 'sine.inOut'}, end);
+        m.to(phone, {rotateZ: i % 2 ? -9 : 9, rotateX: 12, scale: .84, duration: h, ease: 'sine.out'}, end).to(phone, {rotateZ: 0, rotateX: 0, scale: 1, duration: h, ease: 'sine.in'}, end + h);
+      } else { // phone turns into the watch
+        m.to(phone, {rotateY: `-=180`, rotateZ: 14, scale: .3, duration: h, ease: 'sine.in'}, end).to(phone, {opacity: 0, duration: .06}, end + h - .06);
+        m.to(watch, {opacity: 1, duration: .06}, end + h - .06).to(watch, {rotateY: 0, scale: 1, duration: h, ease: 'back.out(1.4)'}, end + h);
+      }
+    });
+    show(0);
+    // the phone stands up as the scene scrolls in
+    gsap.fromTo(st, {rotateX: 58, y: 90, scale: .72, transformPerspective: 900}, {rotateX: 0, y: 0, scale: 1, ease: 'none', scrollTrigger: {trigger: scene, start: 'top 85%', end: 'top top', scrub: .4}});
+    // tap like stories: left side is next, right side is back
+    st.addEventListener('click', e => {
+      const k = Math.max(0, Math.min(LAST, cur + (e.clientX < innerWidth / 2 ? 1 : -1)));
+      const track = scene.offsetHeight - scene.firstChild.offsetHeight;
+      scrollTo({top: scene.getBoundingClientRect().top + scrollY + track * (k * STEP + .4) / TOTAL, behavior: 'smooth'});
+    });
+
+    // website mockup lifts up to face the reader
+    gsap.fromTo('.browser', {rotateX: 42, rotateY: -14, scale: .86, transformPerspective: 1000}, {rotateX: 0, rotateY: 0, scale: 1, ease: 'none', scrollTrigger: {trigger: '.browser', start: 'top 100%', end: 'top 35%', scrub: .5}});
+    if (innerWidth <= 620) {
+      // idea cards: the covered card shrinks back into the pile
+      const tiles = gsap.utils.toArray('.tile');
+      tiles.forEach((t, i) => { t.classList.remove('rv'); if (i === tiles.length - 1) return;
+        gsap.to(t, {scale: .9 + i * .008, ease: 'none', scrollTrigger: {trigger: tiles[i + 1], start: 'top 75%', end: () => 'top ' + (92 + (i + 1) * 9), scrub: true}}); });
+      document.querySelectorAll('.step').forEach(s => { s.classList.remove('rv'); ScrollTrigger.create({trigger: s, start: 'top 62%', onEnter: () => s.classList.add('lit'), onLeaveBack: () => s.classList.remove('lit')}); });
+    }
+  }
 
   // smooth scroll
   if (window.Lenis && fine) {
@@ -738,14 +900,18 @@ if (!window.gsap || reduce) {
   const tl = gsap.timeline({defaults:{ease:'expo.out'}});
   tl.from('.hero h1 .ln>span', {yPercent: 110, duration: 1.2, stagger: .12})
     .from('.h-in', {y: 24, opacity: 0, duration: 1, stagger: .08}, '-=.9');
-  devs.forEach((d, k) => {
+  if (live) {
+    const ft = gsap.timeline({defaults: {ease: 'none'}, scrollTrigger: {trigger: '#fan', start: 'top 95%', end: 'top 12%', scrub: .5}});
+    ft.fromTo('.d1', {rotateX: 50, y: 60, scale: .8}, {rotateX: 0, y: 0, scale: 1, duration: .6}, 0);
+    [['.d2', -1], ['.d3', 1]].forEach(([d, s]) => ft.fromTo(d, {x: 0, y: 70, rotateX: 50, rotate: 0, scale: .75, z: -120}, {x: s * 112, y: 46, rotateX: 0, rotate: s * 10, rotateY: -s * 18, scale: 1, z: -120, duration: .8}, .2));
+  } else devs.forEach((d, k) => {
     const p = fanPos[k]; if (!p) return;
     gsap.set(d, {x: 0, y: 260, rotate: 0, z: 0, opacity: 0});
     tl.to(d, {x: p.x, y: p.y, rotate: p.r, z: p.z, opacity: 1, duration: 1.6}, 0.55 + k * .07);
   });
   // parallax: phones spread further as you scroll past
   gsap.to('#fan', {yPercent: -10, ease: 'none', scrollTrigger: {trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true}});
-  devs.forEach((d, k) => { const p = fanPos[k]; if (!p || !k) return;
+  if (!live) devs.forEach((d, k) => { const p = fanPos[k]; if (!p || !k) return;
     gsap.to(d, {x: p.x * 1.25, rotate: p.r * 1.5, ease: 'none', immediateRender: false, scrollTrigger: {trigger: '.hero', start: '30% top', end: 'bottom top', scrub: true}}); });
   if (fine) {
     const fan = document.getElementById('fan');
@@ -768,10 +934,8 @@ if (!window.gsap || reduce) {
   gsap.to('.stage .ring:not(.r2)', {rotate: -360, duration: 40, repeat: -1, ease: 'none'});
 
   // process line
-  gsap.to('#trackFill', {scaleX: 1, ease: 'none', scrollTrigger: {trigger: '#steps', start: 'top 75%', end: 'bottom 60%', scrub: true}});
+  gsap.to('#trackFill', {[live && innerWidth <= 620 ? 'scaleY' : 'scaleX']: 1, ease: 'none', scrollTrigger: {trigger: '#steps', start: 'top 75%', end: 'bottom 60%', scrub: true}});
 }
-
-/* ---------- animated 3D logo ---------- */
 
 </script>
 </body>
