@@ -933,7 +933,12 @@ if (!window.gsap || reduce) {
   }
 
   // reveals
-  ScrollTrigger.batch('.rv', {start: 'top 90%', once: true, onEnter: b => gsap.to(b, {opacity: 1, y: 0, duration: 1, stagger: .07, ease: 'expo.out'})});
+  ScrollTrigger.batch('.rv', {start: 'top 90%', once: true, onEnter: b => {
+    // after a jump (menu links) reveal skipped items at once, so what is on screen never waits in line behind them
+    const seen = b.filter(e => ScrollTrigger.isInViewport(e)), skipped = b.filter(e => !seen.includes(e));
+    if (skipped.length) gsap.set(skipped, {opacity: 1, y: 0});
+    if (seen.length) gsap.to(seen, {opacity: 1, y: 0, duration: 1, stagger: .07, ease: 'expo.out'});
+  }});
 
   // counters
   document.querySelectorAll('.count').forEach(el => { const o = {v: 0};
