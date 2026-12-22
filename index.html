@@ -6,15 +6,22 @@
 <title>POSIBL | פיתוח אפליקציות ואתרים במחיר נגיש</title>
 <meta name="description" content="POSIBL מפתחת אפליקציות iOS ואנדרואיד, וגם אתרים ודפי נחיתה, לעסקים ולאנשים פרטיים. מאפיון ועד ההשקה, בשבועות ובמחיר נגיש.">
 <meta name="keywords" content="פיתוח אפליקציות, בניית אפליקציה לעסק, אפליקציה במחיר נגיש, אפליקציה לזימון תורים, אפליקציה למאמן כושר, פיתוח אפליקציות iOS ואנדרואיד, בניית אתרים, דף נחיתה לעסק">
+<link rel="icon" sizes="64x64" href="/favicon.ico">
 <link rel="icon" type="image/svg+xml" href="img/brand/posibl-mark.svg">
-<link rel="icon" type="image/png" href="img/brand/favicon-64.png">
 <link rel="apple-touch-icon" href="img/brand/apple-touch-icon.png">
 <link rel="canonical" href="https://posibl.co.il/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="he_IL">
-<meta property="og:title" content="POSIBL | אפליקציה אמיתית, במחיר נגיש">
-<meta property="og:description" content="מאפיון ועד App Store ו-Google Play. אפליקציות שכבר עובדות אצל עסקים אמיתיים.">
-<meta property="og:image" content="https://posibl.co.il/img/screens/michael-c.jpg">
+<meta property="og:title" content="POSIBL | אפליקציה אמיתית לעסק שלך">
+<meta property="og:description" content="אפליקציות, אתרים ודפי נחיתה, מהרעיון ועד ההשקה. מחיר סגור מראש, תוך שבועות.">
+<meta property="og:url" content="https://posibl.co.il/">
+<meta property="og:site_name" content="POSIBL">
+<meta property="og:image" content="https://posibl.co.il/img/brand/share.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="POSIBL: אפליקציה אמיתית לעסק שלך, במחיר שמתאים לכל אחד">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#14161F">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -41,7 +48,7 @@ html{overflow-x:clip}
 body{background:var(--bg);color:var(--text);font-family:"IBM Plex Sans Hebrew",system-ui,sans-serif;line-height:1.65;overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
-h1,h2,h3{font-family:Rubik,"IBM Plex Sans Hebrew",sans-serif;font-weight:600;line-height:1.08;letter-spacing:-.025em}
+h1,h2,h3{font-family:Rubik,"IBM Plex Sans Hebrew",sans-serif;font-weight:600;line-height:1.08;letter-spacing:-.025em;text-wrap:balance}
 .mono{font-family:"JetBrains Mono",monospace;font-size:12.5px;letter-spacing:.06em;color:var(--dim);direction:ltr;unicode-bidi:isolate}
 .wrap{width:min(1200px,100% - 32px);margin-inline:auto}
 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -116,7 +123,7 @@ nav ul a:hover{color:var(--text);background:rgba(255,255,255,.05)}
 section{position:relative}
 .sec{padding:140px 0}
 .head{max-width:760px}
-.head .mono{display:block;margin-bottom:18px;color:var(--acc)}
+.head .mono{display:block;text-align:right;margin-bottom:18px;color:var(--acc)}
 .h2{font-size:clamp(34px,4.8vw,60px)}
 .sub{color:var(--muted);font-size:18.5px;margin-top:18px;max-width:620px}
 
@@ -264,6 +271,7 @@ details p{color:var(--muted);padding:0 0 24px;max-width:620px}
 form{display:grid;gap:12px}
 .f-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 input,select,textarea{width:100%;padding:15px 16px;border-radius:12px;border:1px solid var(--line2);background:rgba(10,11,16,.55);color:var(--text);font:inherit;font-size:16px;outline:none;transition:border-color .2s,box-shadow .2s}
+input[type=tel]{direction:rtl;text-align:right}
 input::placeholder,textarea::placeholder{color:var(--dim)}
 input:focus,select:focus,textarea:focus{border-color:var(--acc);box-shadow:0 0 0 4px rgba(165,176,255,.14)}
 select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:18px 50%,24px 50%;background-size:6px 6px;background-repeat:no-repeat}
@@ -825,6 +833,11 @@ if (!window.gsap || reduce) {
     gsap.set([phone, watch, ...sides.flat()], {xPercent: -50, yPercent: -50});
     gsap.set(watch, {scale: .3, rotateY: 180});
     const waBtn = document.getElementById('waBtn');
+    // the floating button steps aside where it would cover text or form fields
+    const waWhy = new Set(), waAway = (why, on) => { waWhy[on ? 'add' : 'delete'](why); waBtn.classList.toggle('away', waWhy.size > 0); };
+    waAway('hero', scrollY < innerHeight * .6);
+    addEventListener('scroll', () => waAway('hero', scrollY < innerHeight * .6), {passive: true});
+    new IntersectionObserver(es => waAway('form', es[0].isIntersecting), {rootMargin: '0px 0px -15% 0px'}).observe(document.getElementById('lead'));
     let cur = -1;
     const show = t => {
       const k = Math.max(0, Math.min(LAST, Math.floor((t + FLIP / 2) / STEP)));
@@ -836,7 +849,7 @@ if (!window.gsap || reduce) {
       caps[k].classList.toggle('more', (t - k * STEP) / HOLD > .52);
     };
     const m = gsap.timeline({defaults: {ease: 'none'}, onUpdate: () => show(m.time()),
-      scrollTrigger: {trigger: scene, start: 'top top', end: 'bottom bottom', scrub: .5, onToggle: s => waBtn.classList.toggle('away', s.isActive)}});
+      scrollTrigger: {trigger: scene, start: 'top top', end: 'bottom bottom', scrub: .5, onToggle: s => waAway('scene', s.isActive)}});
     apps.forEach((a, i) => {
       const t0 = i * STEP, end = t0 + HOLD, w = i === LAST, [l, r] = sides[i], obj = w ? watch : phone;
       const X = w ? 62 : 66;
